@@ -4,7 +4,7 @@
 
 The CTAB extraction has become a common approach for extraction DNA from plant samples, especially difficult ones with secondary compounds or herbarium specimens. Exactly what a CTAB protocol is can be highly variable, but they all use cetyltrimethylammonium bromide (CTAB; CAS 57-09-0) as the detergent for breaking down cell walls. The CTAB protocol goes back to a 1987 paper that I likely most only glanced at once [@doyle1987rapid], as many labs have put their own spin on the protocol since. Anything that is not the original is often called a "modified" CTAB protocol in the literature, and this can lead to a lot of confusion about how exactly samples were extracted when the protocl itself is not published or easily findable [@schenk2023modified].
 
-Now, it is our turn to do the modified CTAB protocol. It is a mixture of multiple protocols I learned along the way. It is not necessarily better or worse than others, but it is here and may be developed with more detail over time. The buffer recipes will be added soon too.
+Now, it is our turn to do the modified CTAB protocol. It is a mixture of multiple protocols I learned along the way. Where small differences in this one versus others originated is not always clear to me. It is not necessarily better or worse than others, but it is here and may be developed with more detail over time. The buffer recipes will be added soon too.
 
 ### Sample Preparation
 
@@ -20,7 +20,7 @@ Now, it is our turn to do the modified CTAB protocol. It is a mixture of multipl
  * The exact speed depends on the machine, but no need to overgrind or stress the mill. For leaf samples, you might grind a minute, check, then grind again if needed.
 3. Add 750${\mu}L$ of CTAB + beta-mercaptoethanol isolation buffer to each tube with the beads still in.
  * Pay attention to not cause any splash-contamination when working with many samples. I like to close the tubes as I finish.
-4. Give each tube a little shake or touch with the vortex genie to ensure tissue is not caked together at the bottom of the tube.
+4. Mix by inversion. Give each tube a little flick or touch with the vortex genie to ensure tissue is not caked together at the bottom of the tube.
 5. Let it incubate in a waterbath at 65$^\circ$C for 30 minutes.
 6. Remove from waterbath and add 750${\mu}L$ of chloroform: isoamyl alcohol (24:1)
 7. Let it incubate at room temperature on an orbital shaker for 30 minutes (250 rev/minute).
@@ -34,13 +34,26 @@ Now, it is our turn to do the modified CTAB protocol. It is a mixture of multipl
 
 ### Purification
 
-1. Centrifuge at 13,000rpm for 15 minutes
+1. Centrifuge at 13,000rpm for 10 minutes at 4$^\circ$C
+ * A refrigerated centrifuge is used here. If not available, 15 minutes at room temp is probably fine.
 2. Decant the aqeous phase
  * Ensure that you do not dislodged the pelleted DNA and discard it by accident
-3. Add 750${\mu}L$ of 70% ethanol to wash the pellet
-4. TBD - Extra steps I need to look up
-5. Centrifuge at 13,000rpm for 15 minutes
-6. Discard the aqueous phase
+3. Add 700${\mu}L$ of cold 80% ethanol to wash the pellet
+ * Prepare the ethanol fresh and keep it in the -20$^\circ$C freezer until you need it.
+4. Centrifuge at 13,000rpm for 10 minutes at 4$^\circ$C
+5. Decant the aqeous phase
+6. Resuspend the pellets in 100${\mu}L$ of TE buffer
+7. Add 2${\mu}L$ of RNAse A[^1] to each sample
+8. Incubate in water bath at 37$^\circ$C for 30 minutes
+9. Add 50${\mu}$L of 5M ammonium acetate
+ * Or half volume as needed
+10. Add 200${\mu}$L of cold absolute ethanol[^2]
+11. Mix by inversion
+12. Incubate at -20$^\circ$C for 30 minutes
+13. Centrifuge at 13,000rpm for 10 minutes at 4$^\circ$C
+14. Discard the aqueous phase
+15. Add 700${\mu}L$ of cold 70% ethanol to wash the pellet
+16. Centrifuge at 13,000rpm for 10 minutes at 4$^\circ$C
 7. Allow the pellet to dry overnight at room temperature
  * Some like to allow the pellet to dry by turning the tube upside-down at about a 45$^\circ$ angle. Just check that the pellet is not loose
 
@@ -54,3 +67,5 @@ Now, it is our turn to do the modified CTAB protocol. It is a mixture of multipl
 Notes about resuspension: You can use other buffers for resuspension too. It depends on the downstream application and long-term storage plan.
 
 
+[^1]: At a concentration of 5${\mu}$g/mL. Adjust accordingly to a total 10${\mu}$g/mL if yours is at a different concentration.
+[^2]: 95% EtOH is absolutely fine

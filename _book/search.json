@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Tiley Lab Manual",
     "section": "",
-    "text": "Preface\nThis is a Quarto book.\nTo learn more about Quarto books visit https://quarto.org/docs/books.",
+    "text": "Preface\nThis is a book created for documenting technical details of the lab’s research. This includes routine and necessarily repeatable computation tasks, wet lab protocols, and general field known-how. This is a living document that was started only in 2026 and it will be a continuous work in progress. The hope is that it can be a crutch for my memory over time, and prove useful to others that stumble across it.\nThis is a Quarto book. To learn more about Quarto books visit https://quarto.org/docs/books.",
     "crumbs": [
       "Preface"
     ]
@@ -14,7 +14,7 @@
     "href": "intro.html",
     "title": "1  Introduction",
     "section": "",
-    "text": "This is a book created from markdown and executable code.\nSee Knuth (1984) for additional discussion of literate programming.\n\n\n\n\nKnuth, Donald E. 1984. “Literate Programming.” Comput. J. 27 (2): 97–111. https://doi.org/10.1093/comjnl/27.2.97.",
+    "text": "TBD",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
     ]
@@ -26,6 +26,7 @@
     "section": "",
     "text": "2.1 Logging in and directory structures\nFIRST, use a terminal window to log into the HPC with the OIT instructions. Now, set that window aside for later.\nI typically find it helpful to create an ssh key for saving time. First, I navigate to my .ssh directory on the local machine and provide a unique name to the output to help manage the multiple keys for different organizations. When prompted for a passphrase, do not provide one as this will cause some issues with the MFA system of the HPC. After creating the key pair, you can edit the config file to provide a shortcut name.\nIn the config file, add the following lines, replacing UNITY_ID with your real one.\nYou will now have two files appear in the directory, ncsursa and ncsursa.pub. You will need to add the contents of your public (*.pub) file to your list of authorized keys on the HPC (remote). Simply open the ~/.ssh/authorized_keys file on the HPC and copy-paste the public key line there. Save all files and close both terminal windows. You should now be able to prompt a login with ssh ncsu.",
     "crumbs": [
+      "Computing",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>HPC</span>"
     ]
   },
@@ -36,6 +37,7 @@
     "section": "",
     "text": "cd ~/.ssh\nssh-keygen -t rsa -f ncsursa\nvim config\n\nHost ncsu\n     User UNITY_ID\n     HostName login.hpc.ncsu.edu",
     "crumbs": [
+      "Computing",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>HPC</span>"
     ]
   },
@@ -46,17 +48,52 @@
     "section": "2.2 For lab server",
     "text": "2.2 For lab server\nssh-keygen -t ed25519\nThis time, you will need to create a passphrase …",
     "crumbs": [
+      "Computing",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>HPC</span>"
     ]
   },
   {
-    "objectID": "summary.html",
-    "href": "summary.html",
-    "title": "3  Summary",
+    "objectID": "chapters/02_Lab/dna_extraction.html",
+    "href": "chapters/02_Lab/dna_extraction.html",
+    "title": "3  DNA Extraction",
     "section": "",
-    "text": "In summary, this book has no content whatsoever.",
+    "text": "3.1 A mini CTAB Protocol\nThe CTAB extraction has become a common approach for extraction DNA from plant samples, especially difficult ones with secondary compounds or herbarium specimens. Exactly what a CTAB protocol is can be highly variable, but they all use cetyltrimethylammonium bromide (CTAB; CAS 57-09-0) as the detergent for breaking down cell walls. The CTAB protocol goes back to a 1987 paper that I likely most only glanced at once (Doyle and Doyle 1987), as many labs have put their own spin on the protocol since. Anything that is not the original is often called a “modified” CTAB protocol in the literature, and this can lead to a lot of confusion about how exactly samples were extracted when the protocl itself is not published or easily findable (Schenk et al. 2023).\nNow, it is our turn to do the modified CTAB protocol. It is a mixture of multiple protocols I learned along the way. Where small differences in this one versus others originated is not always clear to me. It is not necessarily better or worse than others, but it is here and may be developed with more detail over time. The buffer recipes will be added soon too.",
     "crumbs": [
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Summary</span>"
+      "Lab",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>DNA Extraction</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02_Lab/dna_extraction.html#a-mini-ctab-protocol",
+    "href": "chapters/02_Lab/dna_extraction.html#a-mini-ctab-protocol",
+    "title": "3  DNA Extraction",
+    "section": "",
+    "text": "Sample Preparation\n\nPrepare a 2 mL Eppendorf Safelock tube with two sterile 5mm stainless steel beads for each sample.\nWeigh out approximately 20mg of tissue, breaking it into small pieces with a pair of good tweezers, into each tube. Using too much tissue will not leave enough reagent to do the job in the 2 mL tube. If you need more DNA from a particular individual, best to do replicated extractions.\nMove on to extraction or set aside until the next day. I like to weigh samples the evening before, then start the extraction early the next day.\n\n\n\nPrecipitation\n\nPrepare the isolation buffer. 747\\({\\mu}L\\) CTAB + 3\\({\\mu}L\\) of beta-mercaptoethanol.\n\n\nThe CTAB buffer is ideally mixed fresh, but no older than a month. The important thing is to add the beta-mercaptoethanol the day of. Allow the isolation buffer to warm up to 65\\(^\\circ\\)C in a waterbath or oven.\n\n\nGrind tissue in a Mixer Mill or similar. 2 minutes.\n\n\nThe exact speed depends on the machine, but no need to overgrind or stress the mill. For leaf samples, you might grind a minute, check, then grind again if needed.\n\n\nAdd 750\\({\\mu}L\\) of CTAB + beta-mercaptoethanol isolation buffer to each tube with the beads still in.\n\n\nPay attention to not cause any splash-contamination when working with many samples. I like to close the tubes as I finish.\n\n\nMix by inversion. Give each tube a little flick or touch with the vortex genie to ensure tissue is not caked together at the bottom of the tube.\nLet it incubate in a waterbath at 65\\(^\\circ\\)C for 30 minutes.\nRemove from waterbath and add 750\\({\\mu}L\\) of chloroform: isoamyl alcohol (24:1)\nLet it incubate at room temperature on an orbital shaker for 30 minutes (250 rev/minute).\n\n\nYou can put the block with tubes sidesways to allow more shaking. Put other stuff on the platform to ensure your work does not go flying.\n\n\nCentrifuge the tubes at room temp at 13,000rpm for 15 minutes.\nTransfer the 1.5mL of supernant to a new sterile 2mL Eppendrof Safelock.\nAdd 500\\({\\mu}L\\) of cold isopropanol to each tube.\n\n\nKeep your aliquoted isopropanol in the -20\\(^\\circ\\)C freezer until you need it.\n\n\nKeep samples in the -20\\(^\\circ\\)C freezer for at least 24 hours.\n\n\nThere are many antecdotes that leaving samples in the freezer longer at this step yields more DNA. Regardless, it does not hurt if they are left for a couple of weeks or more before proceeding with the next step\n\n\n\nPurification\n\nCentrifuge at 13,000rpm for 10 minutes at 4\\(^\\circ\\)C\n\n\nA refrigerated centrifuge is used here. If not available, 15 minutes at room temp is probably fine.\n\n\nDecant the aqeous phase\n\n\nEnsure that you do not dislodged the pelleted DNA and discard it by accident\n\n\nAdd 700\\({\\mu}L\\) of cold 80% ethanol to wash the pellet\n\n\nPrepare the ethanol fresh and keep it in the -20\\(^\\circ\\)C freezer until you need it.\n\n\nCentrifuge at 13,000rpm for 10 minutes at 4\\(^\\circ\\)C\nDecant the aqeous phase\nResuspend the pellets in 100\\({\\mu}L\\) of TE buffer\nAdd 2\\({\\mu}L\\) of RNAse A1 to each sample\nIncubate in water bath at 37\\(^\\circ\\)C for 30 minutes\nAdd 50\\({\\mu}\\)L of 5M ammonium acetate\n\n\nOr half volume as needed\n\n\nAdd 200\\({\\mu}\\)L of cold absolute ethanol2\nMix by inversion\nIncubate at -20\\(^\\circ\\)C for 30 minutes\nCentrifuge at 13,000rpm for 10 minutes at 4\\(^\\circ\\)C\nDiscard the aqueous phase\nAdd 700\\({\\mu}L\\) of cold 70% ethanol to wash the pellet\nCentrifuge at 13,000rpm for 10 minutes at 4\\(^\\circ\\)C\nAllow the pellet to dry overnight at room temperature\n\n\nSome like to allow the pellet to dry by turning the tube upside-down at about a 45\\(^\\circ\\) angle. Just check that the pellet is not loose\n\n\n\nResuspension\n\nWarm molecular-grade water in the oven to 65\\(^\\circ\\)C\nAdd 60\\({\\mu}L\\) of water to each sample\nWarm the sample in water in the oven to 65\\(^\\circ\\)C for 15 minutes to help it go into solution\nRun 5\\({\\mu}L\\) of resuspended sample on a gel to check extraction success prior to further quantification or downstream protocols\n\nNotes about resuspension: You can use other buffers for resuspension too. It depends on the downstream application and long-term storage plan.\n\n\n\n\nDoyle, Jeff J, and Jane L Doyle. 1987. “A Rapid DNA Isolation Procedure for Small Quantities of Fresh Leaf Tissue.” Phytochemical Bulletin.\n\n\nSchenk, John J, L Ellie Becklund, S James Carey, and Paige P Fabre. 2023. “What Is the ‘Modified’ CTAB Protocol? Characterizing Modifications to the CTAB DNA Extraction Protocol.” Applications in Plant Sciences 11 (3): e11517.",
+    "crumbs": [
+      "Lab",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>DNA Extraction</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02_Lab/dna_extraction.html#footnotes",
+    "href": "chapters/02_Lab/dna_extraction.html#footnotes",
+    "title": "3  DNA Extraction",
+    "section": "",
+    "text": "At a concentration of 5\\({\\mu}\\)g/mL. Adjust accordingly to a total 10\\({\\mu}\\)g/mL if yours is at a different concentration.↩︎\n95% EtOH is absolutely fine↩︎",
+    "crumbs": [
+      "Lab",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>DNA Extraction</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/buffers.html",
+    "href": "appendices/buffers.html",
+    "title": "Appendix A — Buffers",
+    "section": "",
+    "text": "TBD",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Buffers</span>"
     ]
   },
   {
@@ -64,8 +101,9 @@
     "href": "references.html",
     "title": "References",
     "section": "",
-    "text": "Knuth, Donald E. 1984. “Literate Programming.” Comput.\nJ. 27 (2): 97–111. https://doi.org/10.1093/comjnl/27.2.97.",
+    "text": "Doyle, Jeff J, and Jane L Doyle. 1987. “A Rapid DNA Isolation\nProcedure for Small Quantities of Fresh Leaf Tissue.”\nPhytochemical Bulletin.\n\n\nSchenk, John J, L Ellie Becklund, S James Carey, and Paige P Fabre.\n2023. “What Is the ‘Modified’ CTAB Protocol?\nCharacterizing Modifications to the CTAB DNA Extraction\nProtocol.” Applications in Plant Sciences 11 (3):\ne11517.",
     "crumbs": [
+      "Appendices",
       "References"
     ]
   }

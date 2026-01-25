@@ -1,5 +1,5 @@
 # Preface {.unnumbered}
 
-This is a Quarto book.
+This is a book created for documenting technical details of the lab’s research. This includes routine and necessarily repeatable computation tasks, wet lab protocols, and general field known-how. This is a living document that was started only in 2026 and it will be a continuous work in progress. The hope is that it can be a crutch for my memory over time, and prove useful to others that stumble across it.
 
-To learn more about Quarto books visit <https://quarto.org/docs/books>.
+This is a Quarto book. To learn more about Quarto books visit <https://quarto.org/docs/books>.
