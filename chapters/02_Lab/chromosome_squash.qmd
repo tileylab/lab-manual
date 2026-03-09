@@ -1,0 +1,11 @@
+# Chromosome Squash Protocol
+
+## Catching chromosomes in mitosis
+Long before sequence based research, there was a lot of work done on the structure of chromosomes. To do this, scientists needed to be able to visualize chromosomes under the microscope. This is not an easy task, as chromosomes are only visible during mitosis, and they are very small. To catch chromosomes in mitosis, scientists use a technique called "chromosome squash". This technique involves taking a sample of cells, treating them with a chemical that arrests them in mitosis, and then squashing them between two slides to spread out the chromosomes for visualization. The chemical commonly used to arrest cells in mitosis is called colchicine. Colchicine disrupts the formation of the mitotic spindle, which is necessary for chromosome segregation. By treating cells with colchicine, scientists can increase the number of cells in mitosis, making it easier to catch chromosomes in the act. Other techniques such as ice water or chemicals such as 8-hydroxyquinoline can also be used to arrest cells in mitosis. Once the cells are arrested, they can be fixed and stained to visualize the chromosomes under a microscope. This technique has been instrumental in advancing our understanding of chromosome structure and function, and it continues to be used in research today. The lab continues to use chromosome squashes when growing root tips are available for plants of interest to study ploidy and genome architecture.
+
+## Buffers
+* Colchicene: 0.05% in water @sec-colchicine
+* Carnoy's fixative: 3:1 ethanol:acetic acid
+* 70% ethanol
+* 1M HCl
+* 1% aceto-orcein in 45% acetic acid

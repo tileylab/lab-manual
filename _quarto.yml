@@ -14,6 +14,7 @@ book:
     - part: chapters/02_Lab/lab_part.qmd
       chapters:
         - chapters/02_Lab/dna_extraction.qmd
+        - chapters/02_Lab/chromosome_squash.qmd
   appendices: 
     - appendices/buffers.qmd
     - references.qmd
