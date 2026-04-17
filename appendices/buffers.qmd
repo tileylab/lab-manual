@@ -3,3 +3,8 @@
 ## 0.05% colchicine {#sec-colchicine}
 
 First, prepare a 0.5% stock solution of colchicine by dissolving 0.25g of colchicine in 50mL of water. Then, dilute this stock solution to a working concentration of 0.05% by mixing 1 part of the stock solution with 9 parts of water. For example, to prepare 100mL of the working solution, mix 10mL of the stock solution with 90mL of water. The solutions should be stored in dark bottles at room temperature. Colchicine is a toxic substance, so it should be handled with care, using appropriate safety precautions such as gloves and eye protection.
+
+
+## 1.0M Tris-HCl, pH 8.0 {#sec-tris}
+
+Dissolve 121.14g of Tris base in approximately 800mL of water. Adjust the pH to 8.0 using concentrated hydrochloric acid (HCl). After adjusting the pH, add water to bring the final volume to 1 liter. Store the solution at room temperature or in a refrigerator for long-term use.

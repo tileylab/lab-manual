@@ -6,6 +6,9 @@ The CTAB extraction has become a common approach for extraction DNA from plant s
 
 Now, it is our turn to do the modified CTAB protocol. It is a mixture of multiple protocols I learned along the way. Where small differences in this one versus others originated is not always clear to me. It is not necessarily better or worse than others, but it is here and may be developed with more detail over time. The buffer recipes will be added soon too.
 
+### Buffers
+* Tris-HCl, pH 8.0 {#sec-tris}
+
 ### Sample Preparation
 
 1. Prepare a 2 mL Eppendorf Safelock tube with two sterile 5mm stainless steel beads for each sample.
