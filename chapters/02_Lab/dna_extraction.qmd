@@ -6,66 +6,125 @@ The CTAB extraction has become a common approach for extraction DNA from plant s
 
 Now, it is our turn to do the modified CTAB protocol. It is a mixture of multiple protocols I learned along the way. Where small differences in this one versus others originated is not always clear to me. It is not necessarily better or worse than others, but it is here and may be developed with more detail over time. The buffer recipes will be added soon too.
 
+The CTAB extraction method is widely used for isolating DNA from plant tissues, especially challenging samples like those rich in secondary metabolites or herbarium specimens. While all CTAB protocols rely on cetyltrimethylammonium bromide (CTAB; CAS 57-09-0) as the primary detergent, the procedures themselves vary considerably. Since the original protocol by Doyle and Doyle (1987) [@doyle1987rapid], many laboratories have developed their own modifications, often without publishing the full methodology, making direct comparisons difficult [@schenk2023modified].
+The protocol presented here is our laboratory's modified CTAB method, developed from established protocols and refined through experience. It is intended to provide a reliable and reproducible workflow, with additional details, including buffer recipes, to be added over time.
+
 ### Buffers
 * Tris-HCl, pH 8.0 {#sec-tris}
 
 ### Sample Preparation
 
-1. Prepare a 2 mL Eppendorf Safelock tube with two sterile 5mm stainless steel beads for each sample.
+1. Prepare a 2 mL untapered Eppendorf Safelock tube with three sterile 5mm stainless steel beads for each sample.
 2. Weigh out approximately 20mg of tissue, breaking it into small pieces with a pair of good tweezers, into each tube. Using too much tissue will not leave enough reagent to do the job in the 2 mL tube. If you need more DNA from a particular individual, best to do replicated extractions.
-3. Move on to extraction or set aside until the next day. I like to weigh samples the evening before, then start the extraction early the next day.
+3. Move on to extraction or set aside until the next day. You can weigh samples the evening before, then start the extraction early the next day.
+
+### Experiment Preparation
+Day 1:  
+
+1. Turn on water bath to 60$^\circ$C  
+
+2. Ensure you have cold isopropanol  
+
+Day 2:  
+
+1. Turn on refrigerated centrifuge  
+
+2. Turn on water bath to 37$^\circ$C  
+
+3. Ensure you have cold 100% and 80% ethanol (ETOH)
+
+### CTAB Preparation
+
+| Make CTAB extraction buffer (12.5mL) | Vol / W | Conc |
+|:-------------------------------------|:--------|:-----|
+| 1.0M Tris pH 8.0                     | 1.25mL  | 100mM|
+| 0.5M EDTA                            | 500uL   | 20mM |
+| NaCl                                 | 1g      | 1.4M |
+| CTAB (cetyltrimethyl ammonium bromide)| 0.24g  | 2%   |
+| PVP (polyvinylpyrrolidone)           | 0.24g   | 2%   |
+| Beta- mercaptoethanol (B-ME) **[add last]**                  | 250uL   | 2%   |
+
+: CTAB Extraction Buffer Recipe {#tbl-buffer}
+
+**[Add B-ME after incubation.]**  
+Mix reagents in a 15mL falcon tube and add ddH20 to bring it up to 12.5mL.   
+Incubate at 60$^\circ$C for 30 minutes with stirring every 10 minutes.
 
 ### Precipitation
 
+#### Day One
+    *See prep*
 1. Prepare the isolation buffer. 747${\mu}L$ CTAB + 3${\mu}L$ of beta-mercaptoethanol.
  * The CTAB buffer is ideally mixed fresh, but no older than a month. The important thing is to add the beta-mercaptoethanol the day of. Allow the isolation buffer to warm up to 65$^\circ$C in a waterbath or oven.
-2. Grind tissue in a Mixer Mill or similar. 2 minutes.
- * The exact speed depends on the machine, but no need to overgrind or stress the mill. For leaf samples, you might grind a minute, check, then grind again if needed.
+2. Grind 20-30mg of 1mm sized tissue pieces in 2mL untapered safelock tubes to prevent leakage or breakage with 3 3mm beads in a mixer mill for 3 intervals of 2 minutes at 30 frequency
+ * The exact speed depends on the machine, but no need to overgrind or stress the mill. 
 3. Add 750${\mu}L$ of CTAB + beta-mercaptoethanol isolation buffer to each tube with the beads still in.
- * Pay attention to not cause any splash-contamination when working with many samples. I like to close the tubes as I finish.
-4. Mix by inversion. Give each tube a little flick or touch with the vortex genie to ensure tissue is not caked together at the bottom of the tube.
+ * Pay attention to not cause any splash-contamination when working with many samples. Close the tubes as they are finished.
+4. Mix by inversion. Give each tube a little flick or touch with the vortex genie to ensure tissue is not caked together at the bottom of the tube.  
+
 5. Let it incubate in a waterbath at 65$^\circ$C for 30 minutes.
-6. Remove from waterbath and add 750${\mu}L$ of chloroform: isoamyl alcohol (24:1)
+ * Invert or lightly vortex every 10 minutes to make sure tissue is suspended in buffer.  
+ * While this is happening make 24:1 Chloroform:isoamyl alcohol here; (24/25) ✕ total volume needed (V)  = chloroform volume (C). V-C = isoamyl alcohol volume needed.  
+
+6. Remove from waterbath and add 750${\mu}L$ of chloroform: isoamyl alcohol (24:1)  
+
 7. Let it incubate at room temperature on an orbital shaker for 30 minutes (250 rev/minute).
- * You can put the block with tubes sidesways to allow more shaking. Put other stuff on the platform to ensure your work does not go flying.
-8. Centrifuge the tubes at room temp at 13,000rpm for 15 minutes.
-9. Transfer the 1.5mL of supernant to a new sterile 2mL Eppendrof Safelock.
+ * Put the block with tubes sidesways to allow more shaking. Place other objects on the platform to ensure the tubes aren't shaken off.
+8. Centrifuge the tubes at room temp at 12,500rpm for 15 minutes.  
+
+9. Transfer 500uL of top aqueous layer to a new sterile 2mL Eppendrof Safelock.  
+ * Be very careful not to touch the bottom layer or the precipitate between the two, which can contaminate/inhibit PCR.  
+
 10. Add 500${\mu}L$ of cold isopropanol to each tube.
  * Keep your aliquoted isopropanol in the -20$^\circ$C freezer until you need it.
 11. Keep samples in the -20$^\circ$C freezer for at least 24 hours.
- * There are many antecdotes that leaving samples in the freezer longer at this step yields more DNA. Regardless, it does not hurt if they are left for a couple of weeks or more before proceeding with the next step
+ * Leaving the samples in the freezer longer at this step yields more DNA. 
 
 ### Purification
 
-1. Centrifuge at 13,000rpm for 10 minutes at 4$^\circ$C
- * A refrigerated centrifuge is used here. If not available, 15 minutes at room temp is probably fine.
-2. Decant the aqeous phase
+#### Day Two 
+    *See prep*
+1. Centrifuge at 8,000rpm for 10 minutes at 4$^\circ$C
+ * A refrigerated centrifuge is used here. 
+2. Decant the aqueous phase
  * Ensure that you do not dislodged the pelleted DNA and discard it by accident
 3. Add 700${\mu}L$ of cold 80% ethanol to wash the pellet
  * Prepare the ethanol fresh and keep it in the -20$^\circ$C freezer until you need it.
-4. Centrifuge at 13,000rpm for 10 minutes at 4$^\circ$C
-5. Decant the aqeous phase
-6. Resuspend the pellets in 100${\mu}L$ of TE buffer
-7. Add 2${\mu}L$ of RNAse A[^1] to each sample
-8. Incubate in water bath at 37$^\circ$C for 30 minutes
-9. Add 50${\mu}$L of 5M ammonium acetate
- * Or half volume as needed
-10. Add 200${\mu}$L of cold absolute ethanol[^2]
-11. Mix by inversion
-12. Incubate at -20$^\circ$C for 30 minutes
-13. Centrifuge at 13,000rpm for 10 minutes at 4$^\circ$C
-14. Discard the aqueous phase
-15. Add 700${\mu}L$ of cold 70% ethanol to wash the pellet
-16. Centrifuge at 13,000rpm for 10 minutes at 4$^\circ$C
-7. Allow the pellet to dry overnight at room temperature
- * Some like to allow the pellet to dry by turning the tube upside-down at about a 45$^\circ$ angle. Just check that the pellet is not loose
+ * Ensure pellet is dislodged in order to be washed fully
+4. Centrifuge at 8,000rpm for 10 minutes at 4$^\circ$C  
+
+5. Decant the aqueous phase and air dry on bench for 10 minutes  
+
+6. Resuspend the pellets in 100${\mu}L$ of TE buffer  
+
+7. Add 2${\mu}L$ of RNAse A[^1] to each sample  
+
+8. Incubate in water bath at 37$^\circ$C for 30 minutes  
+
+9. Add 50${\mu}$L of 5M ammonium acetate  
+
+10. Add 200${\mu}$L of cold absolute ethanol[^2]  
+
+11. Mix by inversion  
+
+12. Incubate at -20$^\circ$C for 30 minutes  
+
+13. Centrifuge at 11,000rpm for 10 minutes at 4$^\circ$C  
+
+14. Discard the aqueous phase  
+
+15. Add 700${\mu}L$ of cold 80% ethanol to wash the pellet  
+
+16. Centrifuge at 11,000rpm for 10 minutes at 4$^\circ$C  
+
+7. Allow the pellet to dry overnight at room temperature or until it is 100% dry
+ * A method for pellet drying is turning the tube upside-down at about a 45$^\circ$ angle. Just check that the pellet is not loose
 
 ### Resuspension
 
-1. Warm molecular-grade water in the oven to 65$^\circ$C
-2. Add 60${\mu}L$ of water to each sample
-3. Warm the sample in water in the oven to 65$^\circ$C for 15 minutes to help it go into solution
-4. Run 5${\mu}L$ of resuspended sample on a gel to check extraction success prior to further quantification or downstream protocols 
+1. Elute pellets in 55uL of molecular grade water
+2. Place samples in an incubator to dissolve for a few hours at 37$^\circ$C
+3. Run nanodrop/gel/Qubit directly after or store in fridge until it's  time to be analyzed 
 
 Notes about resuspension: You can use other buffers for resuspension too. It depends on the downstream application and long-term storage plan.
 

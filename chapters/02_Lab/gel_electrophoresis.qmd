@@ -1,0 +1,30 @@
+# Gel Electrophoresis
+
+## Location
+It's located on the far back bench to the right of the fridge, supplies are in the drawer underneath
+The gel imager is located in Imara Perera's lab 
+
+## Table 1. Reagent amounts for different applications.
+| 1X TAE (Gel Size) | HMW DNA (0.80%) | DNA/Total RNA (1%) | PCR products (1.40%) | Digests/ Genotyping (2%) | Sybr Safe |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **30mL (small)** | 0.24g | 0.3g | 0.42g | 0.6g | 3uL |
+| **50mL (medium)** | 0.4g | 0.5g | 0.7g | 1g | 5uL |
+
+## How To Do It
+1. Prep the gel mold. Select your gel rig size (either 30mL or 50mL), seal off the gel mold with the rubber end caps or use the gel casting tray in the drawer, and insert the comb you want to use. There are a range of combs for creating a variable number of wells.
+
+2. Mix reagents. Mix the appropriate amount of agarose into a glass flask with the appropriate volume of 1x TAE buffer, based on the values in Table 1. Do not add the SYBR Safe until after the microwave step!
+
+3. Microwave. Place the flask in the microwave for 1 minute, then check if there are any crystals left. If so put it in for 10/20 more seconds
+
+4. Cool. Use autoclave glove to carry the flask over to the sink and place it under cold running water while you swirl it until you can comfortably touch the bottom of the flask
+
+5. Add Sybr Safe. Add the appropriate volume of SYBR Safe based on the values in Table 1 and swirl to mix. If the agarose is too cool, the SYBR Safe will not mix into solution and you will need to start over.
+
+6. Cast gel. Pour the agarose solution into the prepared gel mold and cover with tinfoil. Let it solidify at room temperature for 15-30min; the comb will resist being pulled out when it is ready. Remove the gel from the casting tray/remove the rubber ends and put the gel (with the casting tray) into the gel rig.
+
+7. Prep samples. On a small piece of parafilm, pipette 1uL of 6X loading dye for each sample you will be running well-spaced along the parafilm. Mix 5uL of DNA with the 1uL of dye, pipetting up and down multiple times to mix (without going to second stop so no extra bubbles are added).
+ 
+8. Load the gel. Add 5uL of DNA ladder (1kb or 100bp depending on the size of the samples) into the first lane. Then pipette 5uL of each dye:sample mix into each of the remaining wells. The sample should sink into the well, otherwise there was not enough dye added or there might be a non-aqueous solvent (ethanol) in the sample.
+
+9. Run the gel. Place the top on the rig and attach the positive and negative electrodes from the power supply, matching red to red and black to black. The top of the gel (the side with the wells) should be aligned with the black electrode, as the negatively charged DNA will run toward the positively charged (red) electrode. Turn the power supply on to 80-100V and run for ~30min, or until the dye front is about ¾ of the way down the gel.

@@ -15,6 +15,12 @@ book:
       chapters:
         - chapters/02_Lab/dna_extraction.qmd
         - chapters/02_Lab/chromosome_squash.qmd
+        - chapters/02_Lab/gel_electrophoresis.qmd
+        - chapters/02_Lab/mixer_mill.qmd
+        - chapters/02_Lab/nanodrop.qmd
+        - chapters/02_Lab/autoclave.qmd
+        
+      
   appendices: 
     - appendices/buffers.qmd
     - references.qmd
