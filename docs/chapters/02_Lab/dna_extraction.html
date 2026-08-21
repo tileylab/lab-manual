@@ -2,18 +2,13 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.8.26">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="George P. Tiley">
-<meta name="dcterms.date" content="2026-01-23">
 
-<title>Tiley Lab Manual</title>
+<title>3&nbsp; DNA Extraction – Tiley Lab Manual</title>
 <style>
-/* Default styles provided by pandoc.
-** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -25,27 +20,49 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
-<script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
-<script src="site_libs/clipboard/clipboard.min.js"></script>
-<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="site_libs/quarto-search/fuse.min.js"></script>
-<script src="site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="./">
-<link href="./intro.html" rel="next">
-<script src="site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/popper.min.js"></script>
-<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
-<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3e5b9121e68b3f077afb32f2c64d95.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../chapters/02_Lab/chromosome_squash.html" rel="next">
+<link href="../../chapters/02_Lab/lab_part.html" rel="prev">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-27c261d06b905028a18691de25d09dde.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -74,6 +91,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -86,7 +132,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Preface</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/02_Lab/lab_part.html">Lab</a></li><li class="breadcrumb-item"><a href="../../chapters/02_Lab/dna_extraction.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">DNA Extraction</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -101,7 +147,7 @@ ul.task-list li input[type="checkbox"] {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
-      <a href="./">Tiley Lab Manual</a> 
+      <a href="../../">Tiley Lab Manual</a> 
     </div>
       </div>
         <div class="mt-2 flex-shrink-0 align-items-center">
@@ -113,19 +159,19 @@ ul.task-list li input[type="checkbox"] {
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./index.html" class="sidebar-item-text sidebar-link active">
+  <a href="../../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Preface</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./intro.html" class="sidebar-item-text sidebar-link">
+  <a href="../../intro.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Introduction</span></span></a>
   </div>
 </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a href="./chapters/01_Computing/computing_part.html" class="sidebar-item-text sidebar-link">
+            <a href="../../chapters/01_Computing/computing_part.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Computing</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
@@ -134,7 +180,7 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./chapters/01_Computing/hpc.html" class="sidebar-item-text sidebar-link">
+  <a href="../../chapters/01_Computing/hpc.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">HPC</span></span></a>
   </div>
 </li>
@@ -142,7 +188,7 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a href="./chapters/02_Lab/lab_part.html" class="sidebar-item-text sidebar-link">
+            <a href="../../chapters/02_Lab/lab_part.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Lab</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
@@ -151,37 +197,37 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./chapters/02_Lab/dna_extraction.html" class="sidebar-item-text sidebar-link">
+  <a href="../../chapters/02_Lab/dna_extraction.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">DNA Extraction</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./chapters/02_Lab/chromosome_squash.html" class="sidebar-item-text sidebar-link">
+  <a href="../../chapters/02_Lab/chromosome_squash.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Chromosome Squash Protocol</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./chapters/02_Lab/gel_electrophoresis.html" class="sidebar-item-text sidebar-link">
+  <a href="../../chapters/02_Lab/gel_electrophoresis.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Gel Electrophoresis</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./chapters/02_Lab/mixer_mill.html" class="sidebar-item-text sidebar-link">
+  <a href="../../chapters/02_Lab/mixer_mill.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Mixer Mill</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./chapters/02_Lab/nanodrop.html" class="sidebar-item-text sidebar-link">
+  <a href="../../chapters/02_Lab/nanodrop.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Nanodrop Usage</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./chapters/02_Lab/autoclave.html" class="sidebar-item-text sidebar-link">
+  <a href="../../chapters/02_Lab/autoclave.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Location</span></span></a>
   </div>
 </li>
@@ -198,13 +244,13 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./appendices/buffers.html" class="sidebar-item-text sidebar-link">
+  <a href="../../appendices/buffers.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Buffers</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./references.html" class="sidebar-item-text sidebar-link">
+  <a href="../../references.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">References</span></a>
   </div>
 </li>
@@ -220,35 +266,32 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#preface" id="toc-preface" class="nav-link active" data-scroll-target="#preface">Preface</a></li>
+  <li><a href="#a-mini-ctab-protocol" id="toc-a-mini-ctab-protocol" class="nav-link active" data-scroll-target="#a-mini-ctab-protocol"><span class="header-section-number">3.1</span> A mini CTAB Protocol</a>
+  <ul class="collapse">
+  <li><a href="#buffers" id="toc-buffers" class="nav-link" data-scroll-target="#buffers">Buffers</a></li>
+  <li><a href="#sample-preparation" id="toc-sample-preparation" class="nav-link" data-scroll-target="#sample-preparation">Sample Preparation</a></li>
+  <li><a href="#experiment-preparation" id="toc-experiment-preparation" class="nav-link" data-scroll-target="#experiment-preparation">Experiment Preparation</a></li>
+  <li><a href="#ctab-preparation" id="toc-ctab-preparation" class="nav-link" data-scroll-target="#ctab-preparation">CTAB Preparation</a></li>
+  <li><a href="#precipitation" id="toc-precipitation" class="nav-link" data-scroll-target="#precipitation">Precipitation</a></li>
+  <li><a href="#purification" id="toc-purification" class="nav-link" data-scroll-target="#purification">Purification</a></li>
+  <li><a href="#resuspension" id="toc-resuspension" class="nav-link" data-scroll-target="#resuspension">Resuspension</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default">
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/02_Lab/lab_part.html">Lab</a></li><li class="breadcrumb-item"><a href="../../chapters/02_Lab/dna_extraction.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">DNA Extraction</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">Tiley Lab Manual</h1>
+<h1 class="title"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">DNA Extraction</span></h1>
 </div>
 
 
 
 <div class="quarto-title-meta">
 
-    <div>
-    <div class="quarto-title-meta-heading">Author</div>
-    <div class="quarto-title-meta-contents">
-             <p>George P. Tiley </p>
-          </div>
-  </div>
     
-    <div>
-    <div class="quarto-title-meta-heading">Published</div>
-    <div class="quarto-title-meta-contents">
-      <p class="date">January 23, 2026</p>
-    </div>
-  </div>
   
     
   </div>
@@ -258,12 +301,232 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="preface" class="level1 unnumbered">
-<h1 class="unnumbered">Preface</h1>
-<p>This is a book created for documenting technical details of the lab’s research. This includes routine and necessarily repeatable computation tasks, wet lab protocols, and general field known-how. This is a living document that was started only in 2026 and it will be a continuous work in progress. The hope is that it can be a crutch for my memory over time, and prove useful to others that stumble across it.</p>
-<p>This is a Quarto book. To learn more about Quarto books visit <a href="https://quarto.org/docs/books" class="uri">https://quarto.org/docs/books</a>.</p>
+<section id="a-mini-ctab-protocol" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="a-mini-ctab-protocol"><span class="header-section-number">3.1</span> A mini CTAB Protocol</h2>
+<p>The CTAB extraction has become a common approach for extraction DNA from plant samples, especially difficult ones with secondary compounds or herbarium specimens. Exactly what a CTAB protocol is can be highly variable, but they all use cetyltrimethylammonium bromide (CTAB; CAS 57-09-0) as the detergent for breaking down cell walls. The CTAB protocol goes back to a 1987 paper that I likely most only glanced at once <span class="citation" data-cites="doyle1987rapid">(<a href="../../references.html#ref-doyle1987rapid" role="doc-biblioref">Doyle and Doyle 1987</a>)</span>, as many labs have put their own spin on the protocol since. Anything that is not the original is often called a “modified” CTAB protocol in the literature, and this can lead to a lot of confusion about how exactly samples were extracted when the protocl itself is not published or easily findable <span class="citation" data-cites="schenk2023modified">(<a href="../../references.html#ref-schenk2023modified" role="doc-biblioref">Schenk et al. 2023</a>)</span>.</p>
+<p>Now, it is our turn to do the modified CTAB protocol. It is a mixture of multiple protocols I learned along the way. Where small differences in this one versus others originated is not always clear to me. It is not necessarily better or worse than others, but it is here and may be developed with more detail over time. The buffer recipes will be added soon too.</p>
+<p>The CTAB extraction method is widely used for isolating DNA from plant tissues, especially challenging samples like those rich in secondary metabolites or herbarium specimens. While all CTAB protocols rely on cetyltrimethylammonium bromide (CTAB; CAS 57-09-0) as the primary detergent, the procedures themselves vary considerably. Since the original protocol by Doyle and Doyle (1987) <span class="citation" data-cites="doyle1987rapid">(<a href="../../references.html#ref-doyle1987rapid" role="doc-biblioref">Doyle and Doyle 1987</a>)</span>, many laboratories have developed their own modifications, often without publishing the full methodology, making direct comparisons difficult <span class="citation" data-cites="schenk2023modified">(<a href="../../references.html#ref-schenk2023modified" role="doc-biblioref">Schenk et al. 2023</a>)</span>. The protocol presented here is our laboratory’s modified CTAB method, developed from established protocols and refined through experience. It is intended to provide a reliable and reproducible workflow, with additional details, including buffer recipes, to be added over time.</p>
+<section id="buffers" class="level3">
+<h3 class="anchored" data-anchor-id="buffers">Buffers</h3>
+<ul>
+<li>Tris-HCl, pH 8.0 {#sec-tris}</li>
+</ul>
+</section>
+<section id="sample-preparation" class="level3">
+<h3 class="anchored" data-anchor-id="sample-preparation">Sample Preparation</h3>
+<ol type="1">
+<li>Prepare a 2 mL untapered Eppendorf Safelock tube with three sterile 5mm stainless steel beads for each sample.</li>
+<li>Weigh out approximately 20mg of tissue, breaking it into small pieces with a pair of good tweezers, into each tube. Using too much tissue will not leave enough reagent to do the job in the 2 mL tube. If you need more DNA from a particular individual, best to do replicated extractions.</li>
+<li>Move on to extraction or set aside until the next day. You can weigh samples the evening before, then start the extraction early the next day.</li>
+</ol>
+</section>
+<section id="experiment-preparation" class="level3">
+<h3 class="anchored" data-anchor-id="experiment-preparation">Experiment Preparation</h3>
+<p>Day 1:</p>
+<ol type="1">
+<li><p>Turn on water bath to 60<span class="math inline">\(^\circ\)</span>C</p></li>
+<li><p>Ensure you have cold isopropanol</p></li>
+</ol>
+<p>Day 2:</p>
+<ol type="1">
+<li><p>Turn on refrigerated centrifuge</p></li>
+<li><p>Turn on water bath to 37<span class="math inline">\(^\circ\)</span>C</p></li>
+<li><p>Ensure you have cold 100% and 80% ethanol (ETOH)</p></li>
+</ol>
+</section>
+<section id="ctab-preparation" class="level3">
+<h3 class="anchored" data-anchor-id="ctab-preparation">CTAB Preparation</h3>
+<div id="tbl-buffer" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-buffer-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;3.1: CTAB Extraction Buffer Recipe
+</figcaption>
+<div aria-describedby="tbl-buffer-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 71%">
+<col style="width: 16%">
+<col style="width: 11%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Make CTAB extraction buffer (12.5mL)</th>
+<th style="text-align: left;">Vol / W</th>
+<th style="text-align: left;">Conc</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1.0M Tris pH 8.0</td>
+<td style="text-align: left;">1.25mL</td>
+<td style="text-align: left;">100mM</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">0.5M EDTA</td>
+<td style="text-align: left;">500uL</td>
+<td style="text-align: left;">20mM</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">NaCl</td>
+<td style="text-align: left;">1g</td>
+<td style="text-align: left;">1.4M</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">CTAB (cetyltrimethyl ammonium bromide)</td>
+<td style="text-align: left;">0.24g</td>
+<td style="text-align: left;">2%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">PVP (polyvinylpyrrolidone)</td>
+<td style="text-align: left;">0.24g</td>
+<td style="text-align: left;">2%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Beta- mercaptoethanol (B-ME) <strong>[add last]</strong></td>
+<td style="text-align: left;">250uL</td>
+<td style="text-align: left;">2%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>[Add B-ME after incubation.]</strong><br>
+Mix reagents in a 15mL falcon tube and add ddH20 to bring it up to 12.5mL.<br>
+Incubate at 60<span class="math inline">\(^\circ\)</span>C for 30 minutes with stirring every 10 minutes.</p>
+</section>
+<section id="precipitation" class="level3">
+<h3 class="anchored" data-anchor-id="precipitation">Precipitation</h3>
+<section id="day-one" class="level4">
+<h4 class="anchored" data-anchor-id="day-one">Day One</h4>
+<pre><code>*See prep*</code></pre>
+<ol type="1">
+<li>Prepare the isolation buffer. 747<span class="math inline">\({\mu}L\)</span> CTAB + 3<span class="math inline">\({\mu}L\)</span> of beta-mercaptoethanol.</li>
+</ol>
+<ul>
+<li>The CTAB buffer is ideally mixed fresh, but no older than a month. The important thing is to add the beta-mercaptoethanol the day of. Allow the isolation buffer to warm up to 65<span class="math inline">\(^\circ\)</span>C in a waterbath or oven.</li>
+</ul>
+<ol start="2" type="1">
+<li>Grind 20-30mg of 1mm sized tissue pieces in 2mL untapered safelock tubes to prevent leakage or breakage with 3 3mm beads in a mixer mill for 3 intervals of 2 minutes at 30 frequency</li>
+</ol>
+<ul>
+<li>The exact speed depends on the machine, but no need to overgrind or stress the mill.</li>
+</ul>
+<ol start="3" type="1">
+<li>Add 750<span class="math inline">\({\mu}L\)</span> of CTAB + beta-mercaptoethanol isolation buffer to each tube with the beads still in.</li>
+</ol>
+<ul>
+<li>Pay attention to not cause any splash-contamination when working with many samples. Close the tubes as they are finished.</li>
+</ul>
+<ol start="4" type="1">
+<li><p>Mix by inversion. Give each tube a little flick or touch with the vortex genie to ensure tissue is not caked together at the bottom of the tube.</p></li>
+<li><p>Let it incubate in a waterbath at 65<span class="math inline">\(^\circ\)</span>C for 30 minutes.</p></li>
+</ol>
+<ul>
+<li>Invert or lightly vortex every 10 minutes to make sure tissue is suspended in buffer.<br>
+</li>
+<li>While this is happening make 24:1 Chloroform:isoamyl alcohol here; (24/25) ✕ total volume needed (V) = chloroform volume (C). V-C = isoamyl alcohol volume needed.</li>
+</ul>
+<ol start="6" type="1">
+<li><p>Remove from waterbath and add 750<span class="math inline">\({\mu}L\)</span> of chloroform: isoamyl alcohol (24:1)</p></li>
+<li><p>Let it incubate at room temperature on an orbital shaker for 30 minutes (250 rev/minute).</p></li>
+</ol>
+<ul>
+<li>Put the block with tubes sidesways to allow more shaking. Place other objects on the platform to ensure the tubes aren’t shaken off.</li>
+</ul>
+<ol start="8" type="1">
+<li><p>Centrifuge the tubes at room temp at 12,500rpm for 15 minutes.</p></li>
+<li><p>Transfer 500uL of top aqueous layer to a new sterile 2mL Eppendrof Safelock.<br>
+</p></li>
+</ol>
+<ul>
+<li>Be very careful not to touch the bottom layer or the precipitate between the two, which can contaminate/inhibit PCR.</li>
+</ul>
+<ol start="10" type="1">
+<li>Add 500<span class="math inline">\({\mu}L\)</span> of cold isopropanol to each tube.</li>
+</ol>
+<ul>
+<li>Keep your aliquoted isopropanol in the -20<span class="math inline">\(^\circ\)</span>C freezer until you need it.</li>
+</ul>
+<ol start="11" type="1">
+<li>Keep samples in the -20<span class="math inline">\(^\circ\)</span>C freezer for at least 24 hours.</li>
+</ol>
+<ul>
+<li>Leaving the samples in the freezer longer at this step yields more DNA.</li>
+</ul>
+</section>
+</section>
+<section id="purification" class="level3">
+<h3 class="anchored" data-anchor-id="purification">Purification</h3>
+<section id="day-two" class="level4">
+<h4 class="anchored" data-anchor-id="day-two">Day Two</h4>
+<pre><code>*See prep*</code></pre>
+<ol type="1">
+<li>Centrifuge at 8,000rpm for 10 minutes at 4<span class="math inline">\(^\circ\)</span>C</li>
+</ol>
+<ul>
+<li>A refrigerated centrifuge is used here.</li>
+</ul>
+<ol start="2" type="1">
+<li>Decant the aqueous phase</li>
+</ol>
+<ul>
+<li>Ensure that you do not dislodged the pelleted DNA and discard it by accident</li>
+</ul>
+<ol start="3" type="1">
+<li>Add 700<span class="math inline">\({\mu}L\)</span> of cold 80% ethanol to wash the pellet</li>
+</ol>
+<ul>
+<li>Prepare the ethanol fresh and keep it in the -20<span class="math inline">\(^\circ\)</span>C freezer until you need it.</li>
+<li>Ensure pellet is dislodged in order to be washed fully</li>
+</ul>
+<ol start="4" type="1">
+<li><p>Centrifuge at 8,000rpm for 10 minutes at 4<span class="math inline">\(^\circ\)</span>C</p></li>
+<li><p>Decant the aqueous phase and air dry on bench for 10 minutes</p></li>
+<li><p>Resuspend the pellets in 100<span class="math inline">\({\mu}L\)</span> of TE buffer</p></li>
+<li><p>Add 2<span class="math inline">\({\mu}L\)</span> of RNAse A<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> to each sample</p></li>
+<li><p>Incubate in water bath at 37<span class="math inline">\(^\circ\)</span>C for 30 minutes</p></li>
+<li><p>Add 50<span class="math inline">\({\mu}\)</span>L of 5M ammonium acetate</p></li>
+<li><p>Add 200<span class="math inline">\({\mu}\)</span>L of cold absolute ethanol<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p></li>
+<li><p>Mix by inversion</p></li>
+<li><p>Incubate at -20<span class="math inline">\(^\circ\)</span>C for 30 minutes</p></li>
+<li><p>Centrifuge at 11,000rpm for 10 minutes at 4<span class="math inline">\(^\circ\)</span>C</p></li>
+<li><p>Discard the aqueous phase</p></li>
+<li><p>Add 700<span class="math inline">\({\mu}L\)</span> of cold 80% ethanol to wash the pellet</p></li>
+<li><p>Centrifuge at 11,000rpm for 10 minutes at 4<span class="math inline">\(^\circ\)</span>C</p></li>
+<li><p>Allow the pellet to dry overnight at room temperature or until it is 100% dry</p></li>
+</ol>
+<ul>
+<li>A method for pellet drying is turning the tube upside-down at about a 45<span class="math inline">\(^\circ\)</span> angle. Just check that the pellet is not loose</li>
+</ul>
+</section>
+</section>
+<section id="resuspension" class="level3">
+<h3 class="anchored" data-anchor-id="resuspension">Resuspension</h3>
+<ol type="1">
+<li>Elute pellets in 55uL of molecular grade water</li>
+<li>Place samples in an incubator to dissolve for a few hours at 37<span class="math inline">\(^\circ\)</span>C</li>
+<li>Run nanodrop/gel/Qubit directly after or store in fridge until it’s time to be analyzed</li>
+</ol>
+<p>Notes about resuspension: You can use other buffers for resuspension too. It depends on the downstream application and long-term storage plan.</p>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
+<div id="ref-doyle1987rapid" class="csl-entry" role="listitem">
+Doyle, Jeff J, and Jane L Doyle. 1987. <span>“A Rapid DNA Isolation Procedure for Small Quantities of Fresh Leaf Tissue.”</span> <em>Phytochemical Bulletin</em>.
+</div>
+<div id="ref-schenk2023modified" class="csl-entry" role="listitem">
+Schenk, John J, L Ellie Becklund, S James Carey, and Paige P Fabre. 2023. <span>“What Is the <span>‘Modified’</span> CTAB Protocol? Characterizing Modifications to the CTAB DNA Extraction Protocol.”</span> <em>Applications in Plant Sciences</em> 11 (3): e11517.
+</div>
+</div>
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>At a concentration of 5<span class="math inline">\({\mu}\)</span>g/mL. Adjust accordingly to a total 10<span class="math inline">\({\mu}\)</span>g/mL if yours is at a different concentration.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>95% EtOH is absolutely fine<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
 </section>
 
 </main> <!-- /main -->
@@ -669,10 +932,13 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
+      <a href="../../chapters/02_Lab/lab_part.html" class="pagination-link" aria-label="Lab">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Lab</span>
+      </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./intro.html" class="pagination-link" aria-label="Introduction">
-        <span class="nav-page-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Introduction</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../../chapters/02_Lab/chromosome_squash.html" class="pagination-link" aria-label="Chromosome Squash Protocol">
+        <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Chromosome Squash Protocol</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

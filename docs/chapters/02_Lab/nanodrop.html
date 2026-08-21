@@ -2,16 +2,13 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.8.26">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>2&nbsp; HPC – Tiley Lab Manual</title>
+<title>7&nbsp; Nanodrop Usage – Tiley Lab Manual</title>
 <style>
-/* Default styles provided by pandoc.
-** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -23,41 +20,6 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-/* CSS for syntax highlighting */
-html { -webkit-text-size-adjust: 100%; }
-pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
-pre > code.sourceCode > span:empty { height: 1.2em; }
-.sourceCode { overflow: visible; }
-code.sourceCode > span { color: inherit; text-decoration: inherit; }
-div.sourceCode { margin: 1em 0; }
-pre.sourceCode { margin: 0; }
-@media screen {
-div.sourceCode { overflow: auto; }
-}
-@media print {
-pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
-}
-pre.numberSource code
-  { counter-reset: source-line 0; }
-pre.numberSource code > span
-  { position: relative; left: -4em; counter-increment: source-line; }
-pre.numberSource code > span > a:first-child::before
-  { content: counter(source-line);
-    position: relative; left: -1em; text-align: right; vertical-align: baseline;
-    border: none; display: inline-block;
-    -webkit-touch-callout: none; -webkit-user-select: none;
-    -khtml-user-select: none; -moz-user-select: none;
-    -ms-user-select: none; user-select: none;
-    padding: 0 4px; width: 4em;
-  }
-pre.numberSource { margin-left: 3em;  padding-left: 4px; }
-div.sourceCode
-  {   }
-@media screen {
-pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
-}
 </style>
 
 
@@ -68,18 +30,19 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../../">
-<link href="../../chapters/02_Lab/lab_part.html" rel="next">
-<link href="../../chapters/01_Computing/computing_part.html" rel="prev">
+<link href="../../chapters/02_Lab/autoclave.html" rel="next">
+<link href="../../chapters/02_Lab/mixer_mill.html" rel="prev">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-9e3e5b9121e68b3f077afb32f2c64d95.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-27c261d06b905028a18691de25d09dde.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -120,7 +83,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/01_Computing/computing_part.html">Computing</a></li><li class="breadcrumb-item"><a href="../../chapters/01_Computing/hpc.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">HPC</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/02_Lab/lab_part.html">Lab</a></li><li class="breadcrumb-item"><a href="../../chapters/02_Lab/nanodrop.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Nanodrop Usage</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -168,7 +131,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../chapters/01_Computing/hpc.html" class="sidebar-item-text sidebar-link active">
+  <a href="../../chapters/01_Computing/hpc.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">HPC</span></span></a>
   </div>
 </li>
@@ -209,7 +172,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../chapters/02_Lab/nanodrop.html" class="sidebar-item-text sidebar-link">
+  <a href="../../chapters/02_Lab/nanodrop.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Nanodrop Usage</span></span></a>
   </div>
 </li>
@@ -254,17 +217,18 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#logging-in-and-directory-structures" id="toc-logging-in-and-directory-structures" class="nav-link active" data-scroll-target="#logging-in-and-directory-structures"><span class="header-section-number">2.1</span> Logging in and directory structures</a></li>
-  <li><a href="#for-lab-server" id="toc-for-lab-server" class="nav-link" data-scroll-target="#for-lab-server"><span class="header-section-number">2.2</span> For lab server</a></li>
+  <li><a href="#location" id="toc-location" class="nav-link active" data-scroll-target="#location"><span class="header-section-number">7.1</span> Location</a></li>
+  <li><a href="#supplies" id="toc-supplies" class="nav-link" data-scroll-target="#supplies"><span class="header-section-number">7.2</span> Supplies</a></li>
+  <li><a href="#how-to" id="toc-how-to" class="nav-link" data-scroll-target="#how-to"><span class="header-section-number">7.3</span> How To</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/01_Computing/computing_part.html">Computing</a></li><li class="breadcrumb-item"><a href="../../chapters/01_Computing/hpc.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">HPC</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/02_Lab/lab_part.html">Lab</a></li><li class="breadcrumb-item"><a href="../../chapters/02_Lab/nanodrop.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Nanodrop Usage</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">HPC</span></h1>
+<h1 class="title"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Nanodrop Usage</span></h1>
 </div>
 
 
@@ -281,23 +245,29 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<section id="logging-in-and-directory-structures" class="level2" data-number="2.1">
-<h2 data-number="2.1" class="anchored" data-anchor-id="logging-in-and-directory-structures"><span class="header-section-number">2.1</span> Logging in and directory structures</h2>
-<p>FIRST, use a terminal window to log into the HPC with the OIT <a href="https://hpc.ncsu.edu/Documents/GetStarted.php">instructions</a>. Now, set that window aside for later.</p>
-<p>I typically find it helpful to create an ssh key for saving time. First, I navigate to my <em>.ssh</em> directory on the local machine and provide a unique name to the output to help manage the multiple keys for different organizations. When prompted for a passphrase, do not provide one as this will cause some issues with the MFA system of the HPC. After creating the key pair, you can edit the config file to provide a shortcut name.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> ~/.ssh</span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">ssh-keygen</span> <span class="at">-t</span> rsa <span class="at">-f</span> ncsursa</span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">vim</span> config</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>In the config file, add the following lines, replacing UNITY_ID with your real one.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">Host</span> ncsu</span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>     <span class="ex">User</span> UNITY_ID</span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>     <span class="ex">HostName</span> login.hpc.ncsu.edu</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>You will now have two files appear in the directory, <em>ncsursa</em> and <em>ncsursa.pub</em>. You will need to add the contents of your <strong>public (*.pub)</strong> file to your list of authorized keys on the HPC (remote). Simply open the <em>~/.ssh/authorized_keys</em> file on the HPC and copy-paste the public key line there. Save all files and close both terminal windows. You should now be able to prompt a login with <code>ssh ncsu</code>.</p>
+<section id="location" class="level2" data-number="7.1">
+<h2 data-number="7.1" class="anchored" data-anchor-id="location"><span class="header-section-number">7.1</span> Location</h2>
+<p>The nanodrop is located in Imara Perera’s lab; 3rd floor room ___ to the left as you enter the door</p>
 </section>
-<section id="for-lab-server" class="level2" data-number="2.2">
-<h2 data-number="2.2" class="anchored" data-anchor-id="for-lab-server"><span class="header-section-number">2.2</span> For lab server</h2>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ssh-keygen</span> <span class="at">-t</span> ed25519</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>This time, you will need to create a passphrase …</p>
+<section id="supplies" class="level2" data-number="7.2">
+<h2 data-number="7.2" class="anchored" data-anchor-id="supplies"><span class="header-section-number">7.2</span> Supplies</h2>
+<p>You need to bring a 0-2uL pipette and pipette tips, your samples, and a ‘blank’ (what you used for eluteing the sample)</p>
+</section>
+<section id="how-to" class="level2" data-number="7.3">
+<h2 data-number="7.3" class="anchored" data-anchor-id="how-to"><span class="header-section-number">7.3</span> How To</h2>
+<p>1: Sign into the computer</p>
+<p>2: Click the nanodrop program located on the left side of the monitor screen</p>
+<p>3: Enter your password and hit enter</p>
+<p>4: Select what you’re running (we will mostly use nucleic)</p>
+<p>5: Allow the machine to run a wave length calibration</p>
+<p>6: Place 2uL of your blank on the tiny metal pedestal(sensor) making sure it is centered and there are no air bubbles</p>
+<p>7: Lower the arm and click “_____ blank”</p>
+<p>8: Once it says “load sample” lift the arm and wipe the sensor with a kim wipe before loading 2uL of sample 1 and lower the arm</p>
+<p>9: It will prompt you to name this workbook in order to save it, the suggested name is the date, you can keep that</p>
+<p>10: Click ___ in order to run the sample, once it’s done it will pop up a graph and a line of results on the table near the bottom of the screen</p>
+<p>11: Do this with all of your samples making sure to clean the sensor with a kim wipe after each sample</p>
+<p>12: Once you’re done take a picture of the table of results to write up in the DNA/RNA journals and spreadsheets</p>
+<p>13: You can then just click out of the program, sign out of the computer and leave. MAKE SURE THE ARM IS DOWN</p>
 
 
 </section>
@@ -705,13 +675,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="../../chapters/01_Computing/computing_part.html" class="pagination-link" aria-label="Computing">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Computing</span>
+      <a href="../../chapters/02_Lab/mixer_mill.html" class="pagination-link" aria-label="Mixer Mill">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Mixer Mill</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../../chapters/02_Lab/lab_part.html" class="pagination-link" aria-label="Lab">
-        <span class="nav-page-text">Lab</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../../chapters/02_Lab/autoclave.html" class="pagination-link" aria-label="Location">
+        <span class="nav-page-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Location</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

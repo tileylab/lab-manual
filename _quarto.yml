@@ -1,10 +1,16 @@
 project:
   type: book
+  output-dir: docs
 
 book:
   title: "Tiley Lab Manual"
-  author: "George P. Tiley"
-  date: "1/23/2026"
+  author: 
+    - name: George P. Tiley
+      email: gptiley@ncsu.edu
+    - name: Christel Schober-Colburn
+      email: caschob2@ncsu.edu
+  date: last-modified
+  date-format: "YYYY-MM-DD"
   chapters:
     - index.qmd
     - intro.qmd

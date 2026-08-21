@@ -2,16 +2,13 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.8.26">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Lab – Tiley Lab Manual</title>
+<title>5&nbsp; Gel Electrophoresis – Tiley Lab Manual</title>
 <style>
-/* Default styles provided by pandoc.
-** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -33,18 +30,19 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../../">
-<link href="../../chapters/02_Lab/dna_extraction.html" rel="next">
-<link href="../../chapters/01_Computing/hpc.html" rel="prev">
+<link href="../../chapters/02_Lab/mixer_mill.html" rel="next">
+<link href="../../chapters/02_Lab/chromosome_squash.html" rel="prev">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-9e3e5b9121e68b3f077afb32f2c64d95.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-27c261d06b905028a18691de25d09dde.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -85,7 +83,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/02_Lab/lab_part.html">Lab</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/02_Lab/lab_part.html">Lab</a></li><li class="breadcrumb-item"><a href="../../chapters/02_Lab/gel_electrophoresis.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Gel Electrophoresis</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -141,7 +139,7 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a href="../../chapters/02_Lab/lab_part.html" class="sidebar-item-text sidebar-link active">
+            <a href="../../chapters/02_Lab/lab_part.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Lab</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
@@ -162,7 +160,7 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../chapters/02_Lab/gel_electrophoresis.html" class="sidebar-item-text sidebar-link">
+  <a href="../../chapters/02_Lab/gel_electrophoresis.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Gel Electrophoresis</span></span></a>
   </div>
 </li>
@@ -214,15 +212,23 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#location" id="toc-location" class="nav-link active" data-scroll-target="#location"><span class="header-section-number">5.1</span> Location</a></li>
+  <li><a href="#table-1.-reagent-amounts-for-different-applications." id="toc-table-1.-reagent-amounts-for-different-applications." class="nav-link" data-scroll-target="#table-1.-reagent-amounts-for-different-applications."><span class="header-section-number">5.2</span> Table 1. Reagent amounts for different applications.</a></li>
+  <li><a href="#how-to-do-it" id="toc-how-to-do-it" class="nav-link" data-scroll-target="#how-to-do-it"><span class="header-section-number">5.3</span> How To Do It</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default">
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/02_Lab/lab_part.html">Lab</a></li><li class="breadcrumb-item"><a href="../../chapters/02_Lab/gel_electrophoresis.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Gel Electrophoresis</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">Lab</h1>
+<h1 class="title"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Gel Electrophoresis</span></h1>
 </div>
 
 
@@ -239,8 +245,67 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<section id="location" class="level2" data-number="5.1">
+<h2 data-number="5.1" class="anchored" data-anchor-id="location"><span class="header-section-number">5.1</span> Location</h2>
+<p>It’s located on the far back bench to the right of the fridge, supplies are in the drawer underneath The gel imager is located in Imara Perera’s lab</p>
+</section>
+<section id="table-1.-reagent-amounts-for-different-applications." class="level2" data-number="5.2">
+<h2 data-number="5.2" class="anchored" data-anchor-id="table-1.-reagent-amounts-for-different-applications."><span class="header-section-number">5.2</span> Table 1. Reagent amounts for different applications.</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">1X TAE (Gel Size)</th>
+<th style="text-align: left;">HMW DNA (0.80%)</th>
+<th style="text-align: left;">DNA/Total RNA (1%)</th>
+<th style="text-align: left;">PCR products (1.40%)</th>
+<th style="text-align: left;">Digests/ Genotyping (2%)</th>
+<th style="text-align: left;">Sybr Safe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>30mL (small)</strong></td>
+<td style="text-align: left;">0.24g</td>
+<td style="text-align: left;">0.3g</td>
+<td style="text-align: left;">0.42g</td>
+<td style="text-align: left;">0.6g</td>
+<td style="text-align: left;">3uL</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>50mL (medium)</strong></td>
+<td style="text-align: left;">0.4g</td>
+<td style="text-align: left;">0.5g</td>
+<td style="text-align: left;">0.7g</td>
+<td style="text-align: left;">1g</td>
+<td style="text-align: left;">5uL</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="how-to-do-it" class="level2" data-number="5.3">
+<h2 data-number="5.3" class="anchored" data-anchor-id="how-to-do-it"><span class="header-section-number">5.3</span> How To Do It</h2>
+<ol type="1">
+<li><p>Prep the gel mold. Select your gel rig size (either 30mL or 50mL), seal off the gel mold with the rubber end caps or use the gel casting tray in the drawer, and insert the comb you want to use. There are a range of combs for creating a variable number of wells.</p></li>
+<li><p>Mix reagents. Mix the appropriate amount of agarose into a glass flask with the appropriate volume of 1x TAE buffer, based on the values in Table 1. Do not add the SYBR Safe until after the microwave step!</p></li>
+<li><p>Microwave. Place the flask in the microwave for 1 minute, then check if there are any crystals left. If so put it in for 10/20 more seconds</p></li>
+<li><p>Cool. Use autoclave glove to carry the flask over to the sink and place it under cold running water while you swirl it until you can comfortably touch the bottom of the flask</p></li>
+<li><p>Add Sybr Safe. Add the appropriate volume of SYBR Safe based on the values in Table 1 and swirl to mix. If the agarose is too cool, the SYBR Safe will not mix into solution and you will need to start over.</p></li>
+<li><p>Cast gel. Pour the agarose solution into the prepared gel mold and cover with tinfoil. Let it solidify at room temperature for 15-30min; the comb will resist being pulled out when it is ready. Remove the gel from the casting tray/remove the rubber ends and put the gel (with the casting tray) into the gel rig.</p></li>
+<li><p>Prep samples. On a small piece of parafilm, pipette 1uL of 6X loading dye for each sample you will be running well-spaced along the parafilm. Mix 5uL of DNA with the 1uL of dye, pipetting up and down multiple times to mix (without going to second stop so no extra bubbles are added).</p></li>
+<li><p>Load the gel. Add 5uL of DNA ladder (1kb or 100bp depending on the size of the samples) into the first lane. Then pipette 5uL of each dye:sample mix into each of the remaining wells. The sample should sink into the well, otherwise there was not enough dye added or there might be a non-aqueous solvent (ethanol) in the sample.</p></li>
+<li><p>Run the gel. Place the top on the rig and attach the positive and negative electrodes from the power supply, matching red to red and black to black. The top of the gel (the side with the wells) should be aligned with the black electrode, as the negatively charged DNA will run toward the positively charged (red) electrode. Turn the power supply on to 80-100V and run for ~30min, or until the dye front is about ¾ of the way down the gel.</p></li>
+</ol>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -645,13 +710,13 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="../../chapters/01_Computing/hpc.html" class="pagination-link" aria-label="HPC">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">HPC</span></span>
+      <a href="../../chapters/02_Lab/chromosome_squash.html" class="pagination-link" aria-label="Chromosome Squash Protocol">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Chromosome Squash Protocol</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../../chapters/02_Lab/dna_extraction.html" class="pagination-link" aria-label="DNA Extraction">
-        <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">DNA Extraction</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../../chapters/02_Lab/mixer_mill.html" class="pagination-link" aria-label="Mixer Mill">
+        <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Mixer Mill</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
