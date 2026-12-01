@@ -218,6 +218,116 @@
     ]
   },
   {
+    "objectID": "chapters/03_Field/silica_tissue.html",
+    "href": "chapters/03_Field/silica_tissue.html",
+    "title": "9  Collecting Plant Tissue in Silica",
+    "section": "",
+    "text": "9.1 The importance of being dry\nIn addition to voucher specimens, it is often necessary to collect a small amount of plant tissue stored in silica gel. The goal is to dessicate the tissue as quickly as possible. The faster we can dry healthy leaf tisse, more high-quality DNA can be recovered.",
+    "crumbs": [
+      "Field",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Collecting Plant Tissue in Silica</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03_Field/silica_tissue.html#permits-and-permissions",
+    "href": "chapters/03_Field/silica_tissue.html#permits-and-permissions",
+    "title": "9  Collecting Plant Tissue in Silica",
+    "section": "9.2 Permits and permissions",
+    "text": "9.2 Permits and permissions\nCollect only where you have permission from the land manager, and only under the project’s collecting permits. These cover leaf tissue, vouchers, and germplasm from plants that are not federally listed, state listed, or tracked as rare by the state Natural Heritage Program.\n\nNever sample a listed or tracked taxon. If you are unsure, check the state Natural Heritage list or skip the plant.\nFollow the land manager’s conditions. These can include where you may sample, how many plants, or whether coordinates must be kept private.\nRecord exact coordinates anyway. For sensitive sites, we generalize or withhold coordinates in public databases at the request of the agency or manager. We would still need precise geolocation data for analysis though.\nLog every sample on the day you collect it. Permits require an annual report to each agency listing date, site, coordinates, taxon, and material taken. To help keep track of these data, it can be helpful to record the permit a collection was made under, as we often have permits from multiple stakeholders when sampling across the US.",
+    "crumbs": [
+      "Field",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Collecting Plant Tissue in Silica</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03_Field/silica_tissue.html#your-collecting-kit",
+    "href": "chapters/03_Field/silica_tissue.html#your-collecting-kit",
+    "title": "9  Collecting Plant Tissue in Silica",
+    "section": "9.3 Your collecting kit",
+    "text": "9.3 Your collecting kit\nYou will need:\n\nPre-labeled tea bags, one per plant, each printed with its sample ID\nPre-labeled prefilled silica bags: zip-top bags of indicating silica gel, each labeled with the same ID as its matching tea bag\nCollection notebook or Metadata sheet (printed datasheet)\nClean scissors or pruners\nPencil\nPhone or camera with location tagging turned on\nGPS set to WGS84 with decimal degrees (a phone is acceptable and we can convert as need be)\nOptional, for vouchers: plant press, newspaper, and cardboard ventilators",
+    "crumbs": [
+      "Field",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Collecting Plant Tissue in Silica</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03_Field/silica_tissue.html#sampling-plants",
+    "href": "chapters/03_Field/silica_tissue.html#sampling-plants",
+    "title": "9  Collecting Plant Tissue in Silica",
+    "section": "9.4 Sampling plants",
+    "text": "9.4 Sampling plants\nTarget taxa. Some taxa are not easily identifiable in the field. If you are targeting such taxa, ID to the lowest level that you are confident in, and ensure vouchers are available for subsequent identification.\nPopulations. Treat one stand in one management or burn unit as one population. Collect from as many populations across the range as you can reach. Habitat contrasts are especially valuable, for example wet vs. dry, frequently vs. rarely burned, or Coastal Plain vs. Fall-line Sandhills.\nIndividuals within a population:\n\nSample up to 10 plants per population. Fewer is fine if the stand is small.\nSpace plants at least 10 m apart so each sample is a different genetic individual, not part of the same clump.\nChoose healthy plants with green, unblemished leaves. Flowering plants are best because the panicle helps identification. Vegetative plants are acceptable if you photograph them well.\nTake a few leaves only, never the whole plant. Wiregrass recovers slowly from heavy damage.\n\nIf you are running a vegetation plot. If you are sampling inside a Counting Grass (Global Grassy Group) 50 × 50 m plot, collect from just outside the 21 survey circles and record the plot ID. The protocol avoids destructive sampling within the circles.",
+    "crumbs": [
+      "Field",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Collecting Plant Tissue in Silica</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03_Field/silica_tissue.html#collecting-the-tissue-step-by-step",
+    "href": "chapters/03_Field/silica_tissue.html#collecting-the-tissue-step-by-step",
+    "title": "9  Collecting Plant Tissue in Silica",
+    "section": "9.5 Collecting the tissue, step by step",
+    "text": "9.5 Collecting the tissue, step by step\nEach plant takes about 3–5 minutes. Work one plant at a time so labels, photos, and tissue cannot get mixed up.\n\nTake the next matching pair of pre-labeled tea bag and silica bag, and use the IDs in order. Your kit’s IDs are reserved for you, so never make up a new one or reuse one. Write the ID on your photo scale card.\nPhotograph the plant before you cut anything. See Required photos below. Put the ID card in the first photo.\nRecord the location while standing at the plant: latitude and longitude in decimal degrees (WGS84), plus the GPS accuracy if your device shows it.\nClean your scissors with an alcohol wipe so no tissue carries over from the last plant.\nCut the leaves. Take 10–15 green leaf blades from the outside of the tuft. Use the youngest healthy leaves and avoid brown tips, dead leaves, and anything with rust spots or fungus. Fresh regrowth after a burn is ideal.\nCut the leaves into 2–3 cm pieces straight into the tea bag. Wiregrass leaves are tightly rolled and wiry, so short pieces dry faster. Fill the tea bag loosely, about a thumb-sized pinch (roughly 0.5–1 g fresh), and fold the top over twice so nothing falls out. Remove soil, insects, and other plants.\nPut the tea bag into the silica bag with the same ID right away and seal it. Check that the two IDs match, then push the tea bag down so silica surrounds it.\nFill in the metadata sheet row for that ID before moving to the next plant.\nKeep samples out of the heat. Do not leave the bags in direct sun or on a car dashboard.\n\nTissue should be dry and brittle within 24–48 hours; a dry piece snaps instead of bending. If most of the silica in a bag has changed color, move the tea bag into a fresh prefilled silica bag.",
+    "crumbs": [
+      "Field",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Collecting Plant Tissue in Silica</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03_Field/silica_tissue.html#required-photos",
+    "href": "chapters/03_Field/silica_tissue.html#required-photos",
+    "title": "9  Collecting Plant Tissue in Silica",
+    "section": "9.6 Required photos",
+    "text": "9.6 Required photos\nTake at least four photos of every plant you sample. Without a voucher, the photos are the only way to check the identification, so take them in focus, in good light, and with location tagging on.\n\n\n\n\n\n\n\n\n#\nPhoto\nWhat to show\n\n\n\n\n1\nID shot\nThe sample ID card next to the plant, so the photos that follow can be matched to the sample\n\n\n2\nWhole plant\nThe entire tuft from the side, with a ruler or card for scale\n\n\n3\nInflorescence\nThe panicle filling the frame, with awns visible. If the plant is not flowering, write “vegetative” on the card and photograph it.\n\n\n4\nLeaf base and collar\nA close-up of where the blade meets the sheath at the base of the tuft. Hairiness here helps separate A. stricta from A. beyrichiana.\n\n\n5\nHabitat (once per population)\nA wide shot of the stand and its surroundings\n\n\n\nName or tag the photos with the sample ID, or simply keep them in shooting order with the ID shot first. Record the photo numbers or file names on the datasheet.\n\n[PHOTO PLACEHOLDER] Insert an example photo set here: (1) ID card beside a wiregrass tuft, (2) whole tuft with scale, (3) panicle close-up, (4) leaf base/collar close-up.",
+    "crumbs": [
+      "Field",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Collecting Plant Tissue in Silica</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03_Field/silica_tissue.html#required-metadata",
+    "href": "chapters/03_Field/silica_tissue.html#required-metadata",
+    "title": "9  Collecting Plant Tissue in Silica",
+    "section": "9.7 Required metadata",
+    "text": "9.7 Required metadata\nFill in one row per plant on the day you collect it. Fields marked “Yes” are required; we cannot use a sample without them.\n\n\n\n\n\n\n\n\nField\nRequired\nExample / format\n\n\n\n\nSample ID\nYes\nFF-AD-001\n\n\nCollector name(s)\nYes\nAaron David; J. Smith\n\n\nCollection date\nYes\n2026-11-08\n\n\nTaxon (best ID)\nYes\nAristida beyrichiana\n\n\nID confidence\nYes\nHigh / Medium / Low\n\n\nLatitude, longitude\nYes\n27.1820, -81.3510 (decimal degrees, WGS84)\n\n\nState and county\nYes\nFL, Highlands Co.\n\n\nSite / property name\nYes\nArchbold Biological Station, burn unit 12\n\n\nPermit number(s)\nYes\nfrom the Permits table above\n\n\nPhoto numbers or file names\nYes\nIMG_4410–4413\n\n\nPhenology\nYes\nFlowering / Fruiting / Vegetative\n\n\nVoucher made?\nYes\nY + voucher number, or N\n\n\nGPS accuracy\nIf shown\n±4 m\n\n\nHabitat\nOptional\nMesic flatwoods, sandy soil\n\n\nLast burn\nOptional\nSpring 2026 (approximate is fine)\n\n\nPopulation / plot ID\nOptional\nPopulation name or Counting Grass plot ID\n\n\nNotes\nOptional\nAnything unusual, such as mixed Aristida stand or recent grazing\n\n\n\nThe printed metadata sheet in your kit has these columns. If you would rather enter data digitally, ask for the spreadsheet version.",
+    "crumbs": [
+      "Field",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Collecting Plant Tissue in Silica</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03_Field/silica_tissue.html#optional-voucher-specimens",
+    "href": "chapters/03_Field/silica_tissue.html#optional-voucher-specimens",
+    "title": "9  Collecting Plant Tissue in Silica",
+    "section": "9.8 Optional: voucher specimens",
+    "text": "9.8 Optional: voucher specimens\nVouchers are a bonus. A pressed specimen lets anyone recheck the identification later, which matters because even specialists misidentify plants. Make one only if the land manager allows it and the stand is large enough to lose a plant.\n\nUse the same plant as the silica sample. Give the voucher the same sample ID.\nCollect a fertile piece that includes several flowering culms with panicles, plus leaves with the leaf bases attached. For a large tuft, a section that fits the sheet is enough.\nPress it the same day in newspaper, with the sample ID written on the sheet in pencil. Keep it flat and dry it with good airflow.\nSend it with your silica samples. Primary vouchers are accessioned at the NC State Vascular Plant Herbarium (NCSC), and duplicates can go to a herbarium in your state.",
+    "crumbs": [
+      "Field",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Collecting Plant Tissue in Silica</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03_Field/silica_tissue.html#storage-and-shipping",
+    "href": "chapters/03_Field/silica_tissue.html#storage-and-shipping",
+    "title": "9  Collecting Plant Tissue in Silica",
+    "section": "9.9 Storage and shipping",
+    "text": "9.9 Storage and shipping\n\nCheck the samples after 2–3 days. Leaves should snap cleanly. If they still bend, or most of the silica has changed color, move the tea bag into a fresh silica bag and check again in another day or two.\nOnce the samples are dry, keep them sealed in their silica bags at room temperature, somewhere dark and dry. Dried samples keep for years this way. Do not refrigerate them, because opening a cold bag lets condensation form.\nReturn everything in the prepaid FedEx box. Pack the sealed silica bags (tea bags still inside), the completed metadata sheet, and any pressed vouchers. Fill in the sheet before sealing the box. Return unused labeled bags too, so we know which IDs went unused.\nSend the photos to [photo upload link], or email them to gptiley@ncsu.edu if there are only a few. A phone photo of the completed metadata sheet is a useful backup.\nEmail the lab when you ship with the number of samples and the FedEx tracking number.",
+    "crumbs": [
+      "Field",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Collecting Plant Tissue in Silica</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03_Field/silica_tissue.html#common-problems",
+    "href": "chapters/03_Field/silica_tissue.html#common-problems",
+    "title": "9  Collecting Plant Tissue in Silica",
+    "section": "9.10 Common problems",
+    "text": "9.10 Common problems\n\n\n\n\n\n\n\nProblem\nFix\n\n\n\n\nTissue turns brown or moldy\nToo much tissue, too little silica, or too slow to get into silica. Use smaller pieces, more silica, and get the bag into silica within minutes of cutting.\n\n\nLabel smudged or lost\nBags come pre-labeled. If a label gets damaged, rewrite the ID in pencil on the bag, and use the ID shot to recover the match.\n\n\nPhotos can’t be matched to samples\nAlways take the ID card photo first, and do one plant at a time.\n\n\nNo flowering plants at the site\nSample anyway. Mark “vegetative” and take extra close-ups of the leaf base. Return after the next burn if you can.\n\n\nUnsure it’s wiregrass\nSample it, record low confidence, and photograph it carefully. A wrong guess with good photos is still usable.\n\n\nPlants growing in a continuous mat\nKeep at least 10 m between samples so you don’t sample the same plant twice.",
+    "crumbs": [
+      "Field",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Collecting Plant Tissue in Silica</span>"
+    ]
+  },
+  {
     "objectID": "appendices/buffers.html",
     "href": "appendices/buffers.html",
     "title": "Appendix A — Buffers",
