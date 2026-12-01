@@ -14,7 +14,17 @@
     "href": "intro.html",
     "title": "1  Introduction",
     "section": "",
-    "text": "This is a work-in-progress and protocols are actively being updated. The lab is still going through a period of change and getting set up, so caution is advised from using protocols until the v1.0.0 release.",
+    "text": "1.1 Basic notes on contributing\nThis is a work-in-progress and protocols are actively being updated. The lab is still going through a period of change and getting set up, so caution is advised from using protocols until the v1.0.0 release.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "intro.html#basic-notes-on-contributing",
+    "href": "intro.html#basic-notes-on-contributing",
+    "title": "1  Introduction",
+    "section": "",
+    "text": "Ensure you are working in the git repo. If you do not have it on your local computer yet, you can get it with: git clone https://github.com/tileylab/lab-manual.git\nCreate a new branch to work on your feature git checkout -b feature-x\nEdit as need be\nPush the new branch to GitHub\n\ngit add .\ngit commit -m 'adding new feature x'\ngit push origin feauture-x\n\nCreate a pull request on GitHub to merge the new branch into main",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
     ]

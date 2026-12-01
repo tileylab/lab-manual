@@ -232,8 +232,14 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#basic-notes-on-contributing" id="toc-basic-notes-on-contributing" class="nav-link active" data-scroll-target="#basic-notes-on-contributing"><span class="header-section-number">1.1</span> Basic notes on contributing</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -258,8 +264,23 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p>This is a work-in-progress and protocols are actively being updated. The lab is still going through a period of change and getting set up, so caution is advised from using protocols until the v1.0.0 release.</p>
+<section id="basic-notes-on-contributing" class="level2" data-number="1.1">
+<h2 data-number="1.1" class="anchored" data-anchor-id="basic-notes-on-contributing"><span class="header-section-number">1.1</span> Basic notes on contributing</h2>
+<ol type="1">
+<li>Ensure you are working in the git repo. If you do not have it on your local computer yet, you can get it with: <code>git clone https://github.com/tileylab/lab-manual.git</code></li>
+<li>Create a new branch to work on your feature <code>git checkout -b feature-x</code></li>
+<li>Edit as need be</li>
+<li>Push the new branch to GitHub</li>
+</ol>
+<pre><code>git add .
+git commit -m 'adding new feature x'
+git push origin feauture-x</code></pre>
+<ol start="5" type="1">
+<li>Create a pull request on GitHub to merge the new branch into main</li>
+</ol>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
