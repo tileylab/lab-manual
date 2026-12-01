@@ -1,3 +1,16 @@
 # Introduction
 
 This is a work-in-progress and protocols are actively being updated. The lab is still going through a period of change and getting set up, so caution is advised from using protocols until the v1.0.0 release.
+
+## Basic notes on contributing
+
+1. Ensure you are working in the git repo. If you do not have it on your local computer yet, you can get it with: `git clone https://github.com/tileylab/lab-manual.git`
+2. Create a new branch to work on your feature `git checkout -b feature-x`
+3. Edit as need be
+4. Push the new branch to GitHub
+```
+git add .
+git commit -m 'adding new feature x'
+git push origin feauture-x
+```
+5. Create a pull request on GitHub to merge the new branch into main
