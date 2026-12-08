@@ -19,13 +19,13 @@ You need to bring a 0-2uL pipette and pipette tips, your samples, and a 'blank' 
 
 6: Place 2uL of your blank on the tiny metal pedestal(sensor) making sure it is centered and there are no air bubbles
 
-7: Lower the arm and click "_____ blank"
+7: Lower the arm and click "run blank"
 
 8: Once it says "load sample" lift the arm and wipe the sensor with a kim wipe before loading 2uL of sample 1 and lower the arm
 
 9: It will prompt you to name this workbook in order to save it, the suggested name is the date, you can keep that
 
-10: Click ___ in order to run the sample, once it's done it will pop up a graph and a line of results on the table near the bottom of the screen
+10: Click run sample in order to run the sample, once it's done it will pop up a graph and a line of results on the table near the bottom of the screen
 
 11: Do this with all of your samples making sure to clean the sensor with a kim wipe after each sample
 

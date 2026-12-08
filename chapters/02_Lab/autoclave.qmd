@@ -1,13 +1,15 @@
+# Autoclave 
+
 ## Location
 
-The autoclave is located down the hall from us in Deyu's lab, room ____. The key is hanging on the sample cabinet. 
+The autoclave is located down the hall from us in Deyu's lab, room 4213. The key is hanging on the sample cabinet. 
 When entering the lab, the door straight ahead holds the autoclave
 
 ## Use of autoclave
 
 Instructions for how to use the autoclave are posted on the side of the machine
 
-Some things to know;
+## Some things to know;
 
 1. Always use autoclave gloves
 2. Always sign in
@@ -17,4 +19,4 @@ Some things to know;
 
 > Buffers/any liquids should be run under the Liquid cycle
 
-> Pipettes should be run under 
+> Pipettes should be run under Dry cycles

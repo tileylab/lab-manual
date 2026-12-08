@@ -19,6 +19,7 @@ book:
         - chapters/02_Lab/mixer_mill.qmd
         - chapters/02_Lab/nanodrop.qmd
         - chapters/02_Lab/autoclave.qmd
+        - chapters/02_Lab/qubit.qmd
         
       
   appendices: 
