@@ -1,0 +1,128 @@
+# Collecting Plant Tissue in Silica
+
+## The importance of being dry
+
+In addition to voucher specimens, it is often necessary to collect a small amount of plant tissue stored in silica gel. The goal is to dessicate the tissue as quickly as possible. The faster we can dry healthy leaf tisse, more high-quality DNA can be recovered.
+
+## Permits and permissions
+
+Collect only where you have permission from the land manager, and only under the project's collecting permits. These cover leaf tissue, vouchers, and germplasm from plants that are **not** federally listed, state listed, or tracked as rare by the state Natural Heritage Program. 
+
+- **Never sample a listed or tracked taxon.** If you are unsure, check the state Natural Heritage list or skip the plant.
+- **Follow the land manager's conditions.** These can include where you may sample, how many plants, or whether coordinates must be kept private.
+- **Record exact coordinates anyway.** For sensitive sites, we generalize or withhold coordinates in public databases at the request of the agency or manager. We would still need precise geolocation data for analysis though.
+- **Log every sample on the day you collect it.** Permits require an annual report to each agency listing date, site, coordinates, taxon, and material taken. To help keep track of these data, it can be helpful to record the permit a collection was made under, as we often have permits from multiple stakeholders when sampling across the US.
+
+## Your collecting kit
+
+You will need:
+
+- [ ] **Pre-labeled tea bags**, one per plant, each printed with its sample ID
+- [ ] **Pre-labeled prefilled silica bags**: zip-top bags of indicating silica gel, each labeled with the same ID as its matching tea bag
+- [ ] **Collection notebook** or **Metadata sheet** (printed datasheet)
+- [ ] Clean scissors or pruners
+- [ ] Pencil
+- [ ] Phone or camera with location tagging turned on
+- [ ] GPS set to WGS84 with decimal degrees (a phone is acceptable and we can convert as need be)
+- [ ] *Optional, for vouchers:* plant press, newspaper, and cardboard ventilators
+
+## Sampling plants
+
+**Target taxa.** Some taxa are not easily identifiable in the field. If you are targeting such taxa, ID to the lowest level that you are confident in, and ensure vouchers are available for subsequent identification.
+
+**Populations.** Treat one stand in one management or burn unit as one population. Collect from as many populations across the range as you can reach. Habitat contrasts are especially valuable, for example wet vs. dry, frequently vs. rarely burned, or Coastal Plain vs. Fall-line Sandhills.
+
+**Individuals within a population**:
+
+- Sample **up to 10 plants per population**. Fewer is fine if the stand is small.
+- Space plants **at least 10 m apart** so each sample is a different genetic individual, not part of the same clump.
+- Choose healthy plants with green, unblemished leaves. Flowering plants are best because the panicle helps identification. Vegetative plants are acceptable if you photograph them well.
+- Take a few leaves only, never the whole plant. Wiregrass recovers slowly from heavy damage.
+
+**If you are running a vegetation plot.** If you are sampling inside a Counting Grass (Global Grassy Group) 50 × 50 m plot, collect from just outside the 21 survey circles and record the plot ID. The protocol avoids destructive sampling within the circles.
+
+## Collecting the tissue, step by step
+
+Each plant takes about 3–5 minutes. Work one plant at a time so labels, photos, and tissue cannot get mixed up.
+
+1. **Take the next matching pair** of pre-labeled tea bag and silica bag, and use the IDs in order. Your kit's IDs are reserved for you, so never make up a new one or reuse one. Write the ID on your photo scale card.
+2. **Photograph the plant before you cut anything.** See Required photos below. Put the ID card in the first photo.
+3. **Record the location** while standing at the plant: latitude and longitude in decimal degrees (WGS84), plus the GPS accuracy if your device shows it.
+4. **Clean your scissors** with an alcohol wipe so no tissue carries over from the last plant.
+5. **Cut the leaves.** Take 10–15 green leaf blades from the outside of the tuft. Use the youngest healthy leaves and avoid brown tips, dead leaves, and anything with rust spots or fungus. Fresh regrowth after a burn is ideal.
+6. **Cut the leaves into 2–3 cm pieces** straight into the tea bag. Wiregrass leaves are tightly rolled and wiry, so short pieces dry faster. Fill the tea bag loosely, about a thumb-sized pinch (roughly 0.5–1 g fresh), and fold the top over twice so nothing falls out. Remove soil, insects, and other plants.
+7. **Put the tea bag into the silica bag with the same ID right away** and seal it. Check that the two IDs match, then push the tea bag down so silica surrounds it.
+8. **Fill in the metadata sheet row** for that ID before moving to the next plant.
+9. **Keep samples out of the heat.** Do not leave the bags in direct sun or on a car dashboard.
+
+Tissue should be dry and brittle within 24–48 hours; a dry piece snaps instead of bending. If most of the silica in a bag has changed color, move the tea bag into a fresh prefilled silica bag.
+
+## Required photos
+
+Take at least four photos of every plant you sample. Without a voucher, the photos are the only way to check the identification, so take them in focus, in good light, and with location tagging on.
+
+| # | Photo | What to show |
+| -- | -------------- | ------------------------------------------------------ |
+| 1 | **ID shot** | The sample ID card next to the plant, so the photos that follow can be matched to the sample |
+| 2 | **Whole plant** | The entire tuft from the side, with a ruler or card for scale |
+| 3 | **Inflorescence** | The panicle filling the frame, with awns visible. If the plant is not flowering, write "vegetative" on the card and photograph it. |
+| 4 | **Leaf base and collar** | A close-up of where the blade meets the sheath at the base of the tuft. Hairiness here helps separate *A. stricta* from *A. beyrichiana*. |
+| 5 | *Habitat (once per population)* | A wide shot of the stand and its surroundings |
+
+Name or tag the photos with the sample ID, or simply keep them in shooting order with the ID shot first. Record the photo numbers or file names on the datasheet.
+
+> **[PHOTO PLACEHOLDER]** Insert an example photo set here: (1) ID card beside a wiregrass tuft, (2) whole tuft with scale, (3) panicle close-up, (4) leaf base/collar close-up.
+
+## Required metadata
+
+Fill in one row per plant on the day you collect it. Fields marked "Yes" are required; we cannot use a sample without them.
+
+| Field | Required | Example / format |
+| ------------------------ | ------------- | ----------------------------------------- |
+| Sample ID | Yes | FF-AD-001 |
+| Collector name(s) | Yes | Aaron David; J. Smith |
+| Collection date | Yes | 2026-11-08 |
+| Taxon (best ID) | Yes | *Aristida beyrichiana* |
+| ID confidence | Yes | High / Medium / Low |
+| Latitude, longitude | Yes | 27.1820, -81.3510 (decimal degrees, WGS84) |
+| State and county | Yes | FL, Highlands Co. |
+| Site / property name | Yes | Archbold Biological Station, burn unit 12 |
+| Permit number(s) | Yes | from the Permits table above |
+| Photo numbers or file names | Yes | IMG_4410–4413 |
+| Phenology | Yes | Flowering / Fruiting / Vegetative |
+| Voucher made? | Yes | Y + voucher number, or N |
+| GPS accuracy | If shown | ±4 m |
+| Habitat | Optional | Mesic flatwoods, sandy soil |
+| Last burn | Optional | Spring 2026 (approximate is fine) |
+| Population / plot ID | Optional | Population name or Counting Grass plot ID |
+| Notes | Optional | Anything unusual, such as mixed *Aristida* stand or recent grazing |
+
+The printed metadata sheet in your kit has these columns. If you would rather enter data digitally, ask for the spreadsheet version.
+
+## Optional: voucher specimens
+
+Vouchers are a bonus. A pressed specimen lets anyone recheck the identification later, which matters because even specialists misidentify plants. Make one only if the land manager allows it and the stand is large enough to lose a plant.
+
+- **Use the same plant as the silica sample.** Give the voucher the same sample ID.
+- **Collect a fertile piece** that includes several flowering culms with panicles, plus leaves with the leaf bases attached. For a large tuft, a section that fits the sheet is enough.
+- **Press it the same day** in newspaper, with the sample ID written on the sheet in pencil. Keep it flat and dry it with good airflow.
+- **Send it with your silica samples.** Primary vouchers are accessioned at the NC State Vascular Plant Herbarium (NCSC), and duplicates can go to a herbarium in your state.
+
+## Storage and shipping
+
+- **Check the samples after 2–3 days.** Leaves should snap cleanly. If they still bend, or most of the silica has changed color, move the tea bag into a fresh silica bag and check again in another day or two.
+- **Once the samples are dry,** keep them sealed in their silica bags at room temperature, somewhere dark and dry. Dried samples keep for years this way. Do not refrigerate them, because opening a cold bag lets condensation form.
+- **Return everything in the prepaid FedEx box.** Pack the sealed silica bags (tea bags still inside), the completed metadata sheet, and any pressed vouchers. Fill in the sheet before sealing the box. Return unused labeled bags too, so we know which IDs went unused.
+- **Send the photos** to *[photo upload link]*, or email them to gptiley@ncsu.edu if there are only a few. A phone photo of the completed metadata sheet is a useful backup.
+- **Email the lab when you ship** with the number of samples and the FedEx tracking number.
+
+## Common problems
+
+| Problem | Fix |
+| ------------------------ | ------------------------------------------------------- |
+| Tissue turns brown or moldy | Too much tissue, too little silica, or too slow to get into silica. Use smaller pieces, more silica, and get the bag into silica within minutes of cutting. |
+| Label smudged or lost | Bags come pre-labeled. If a label gets damaged, rewrite the ID in pencil on the bag, and use the ID shot to recover the match. |
+| Photos can't be matched to samples | Always take the ID card photo first, and do one plant at a time. |
+| No flowering plants at the site | Sample anyway. Mark "vegetative" and take extra close-ups of the leaf base. Return after the next burn if you can. |
+| Unsure it's wiregrass | Sample it, record low confidence, and photograph it carefully. A wrong guess with good photos is still usable. |
+| Plants growing in a continuous mat | Keep at least 10 m between samples so you don't sample the same plant twice. |

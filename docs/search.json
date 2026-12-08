@@ -1,0 +1,253 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Tiley Lab Manual",
+    "section": "",
+    "text": "Preface\nThis is a book created for documenting technical details of the lab’s research. This includes routine and necessarily repeatable computation tasks, wet lab protocols, and general field known-how. This is a living document that was started only in 2026 and it will be a continuous work in progress. The hope is that it can be a crutch for my memory over time, and prove useful to others that stumble across it.\nThis is a Quarto book. To learn more about Quarto books visit https://quarto.org/docs/books.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "intro.html",
+    "href": "intro.html",
+    "title": "1  Introduction",
+    "section": "",
+    "text": "This is a work-in-progress and protocols are actively being updated. The lab is still going through a period of change and getting set up, so caution is advised from using protocols until the v1.0.0 release.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01_Computing/hpc.html",
+    "href": "chapters/01_Computing/hpc.html",
+    "title": "2  HPC",
+    "section": "",
+    "text": "2.1 Logging in and directory structures\nFIRST, use a terminal window to log into the HPC with the OIT instructions. Now, set that window aside for later.\nI typically find it helpful to create an ssh key for saving time. First, I navigate to my .ssh directory on the local machine and provide a unique name to the output to help manage the multiple keys for different organizations. When prompted for a passphrase, do not provide one as this will cause some issues with the MFA system of the HPC. After creating the key pair, you can edit the config file to provide a shortcut name.\nIn the config file, add the following lines, replacing UNITY_ID with your real one.\nYou will now have two files appear in the directory, ncsursa and ncsursa.pub. You will need to add the contents of your public (*.pub) file to your list of authorized keys on the HPC (remote). Simply open the ~/.ssh/authorized_keys file on the HPC and copy-paste the public key line there. Save all files and close both terminal windows. You should now be able to prompt a login with ssh ncsu.",
+    "crumbs": [
+      "Computing",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>HPC</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01_Computing/hpc.html#logging-in-and-directory-structures",
+    "href": "chapters/01_Computing/hpc.html#logging-in-and-directory-structures",
+    "title": "2  HPC",
+    "section": "",
+    "text": "cd ~/.ssh\nssh-keygen -t rsa -f ncsursa\nvim config\n\nHost ncsu\n     User UNITY_ID\n     HostName login.hpc.ncsu.edu",
+    "crumbs": [
+      "Computing",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>HPC</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01_Computing/hpc.html#for-lab-server",
+    "href": "chapters/01_Computing/hpc.html#for-lab-server",
+    "title": "2  HPC",
+    "section": "2.2 For lab server",
+    "text": "2.2 For lab server\nssh-keygen -t ed25519\nThis time, you will need to create a passphrase …",
+    "crumbs": [
+      "Computing",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>HPC</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02_Lab/dna_extraction.html",
+    "href": "chapters/02_Lab/dna_extraction.html",
+    "title": "3  DNA Extraction",
+    "section": "",
+    "text": "3.1 A mini CTAB Protocol\nThe CTAB extraction has become a common approach for extraction DNA from plant samples, especially difficult ones with secondary compounds or herbarium specimens. Exactly what a CTAB protocol is can be highly variable, but they all use cetyltrimethylammonium bromide (CTAB; CAS 57-09-0) as the detergent for breaking down cell walls. The CTAB protocol goes back to a 1987 paper that I likely most only glanced at once (Doyle and Doyle 1987), as many labs have put their own spin on the protocol since. Anything that is not the original is often called a “modified” CTAB protocol in the literature, and this can lead to a lot of confusion about how exactly samples were extracted when the protocl itself is not published or easily findable (Schenk et al. 2023).\nNow, it is our turn to do the modified CTAB protocol. It is a mixture of multiple protocols I learned along the way. Where small differences in this one versus others originated is not always clear to me. It is not necessarily better or worse than others, but it is here and may be developed with more detail over time. The buffer recipes will be added soon too.\nThe CTAB extraction method is widely used for isolating DNA from plant tissues, especially challenging samples like those rich in secondary metabolites or herbarium specimens. While all CTAB protocols rely on cetyltrimethylammonium bromide (CTAB; CAS 57-09-0) as the primary detergent, the procedures themselves vary considerably. Since the original protocol by Doyle and Doyle (1987) (Doyle and Doyle 1987), many laboratories have developed their own modifications, often without publishing the full methodology, making direct comparisons difficult (Schenk et al. 2023). The protocol presented here is our laboratory’s modified CTAB method, developed from established protocols and refined through experience. It is intended to provide a reliable and reproducible workflow, with additional details, including buffer recipes, to be added over time.",
+    "crumbs": [
+      "Lab",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>DNA Extraction</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02_Lab/dna_extraction.html#a-mini-ctab-protocol",
+    "href": "chapters/02_Lab/dna_extraction.html#a-mini-ctab-protocol",
+    "title": "3  DNA Extraction",
+    "section": "",
+    "text": "Buffers\n\nTris-HCl, pH 8.0 {#sec-tris}\n\n\n\nSample Preparation\n\nPrepare a 2 mL untapered Eppendorf Safelock tube with three sterile 5mm stainless steel beads for each sample.\nWeigh out approximately 20mg of tissue, breaking it into small pieces with a pair of good tweezers, into each tube. Using too much tissue will not leave enough reagent to do the job in the 2 mL tube. If you need more DNA from a particular individual, best to do replicated extractions.\nMove on to extraction or set aside until the next day. You can weigh samples the evening before, then start the extraction early the next day.\n\n\n\nExperiment Preparation\nDay 1:\n\nTurn on water bath to 60\\(^\\circ\\)C\nEnsure you have cold isopropanol\n\nDay 2:\n\nTurn on refrigerated centrifuge\nTurn on water bath to 37\\(^\\circ\\)C\nEnsure you have cold 100% and 80% ethanol (ETOH)\n\n\n\nCTAB Preparation\n\n\n\nTable 3.1: CTAB Extraction Buffer Recipe\n\n\n\n\n\n\n\n\n\n\nMake CTAB extraction buffer (12.5mL)\nVol / W\nConc\n\n\n\n\n1.0M Tris pH 8.0\n1.25mL\n100mM\n\n\n0.5M EDTA\n500uL\n20mM\n\n\nNaCl\n1g\n1.4M\n\n\nCTAB (cetyltrimethyl ammonium bromide)\n0.24g\n2%\n\n\nPVP (polyvinylpyrrolidone)\n0.24g\n2%\n\n\nBeta- mercaptoethanol (B-ME) [add last]\n250uL\n2%\n\n\n\n\n\n\n[Add B-ME after incubation.]\nMix reagents in a 15mL falcon tube and add ddH20 to bring it up to 12.5mL.\nIncubate at 60\\(^\\circ\\)C for 30 minutes with stirring every 10 minutes.\n\n\nPrecipitation\n\nDay One\n*See prep*\n\nPrepare the isolation buffer. 747\\({\\mu}L\\) CTAB + 3\\({\\mu}L\\) of beta-mercaptoethanol.\n\n\nThe CTAB buffer is ideally mixed fresh, but no older than a month. The important thing is to add the beta-mercaptoethanol the day of. Allow the isolation buffer to warm up to 65\\(^\\circ\\)C in a waterbath or oven.\n\n\nGrind 20-30mg of 1mm sized tissue pieces in 2mL untapered safelock tubes to prevent leakage or breakage with 3 3mm beads in a mixer mill for 3 intervals of 2 minutes at 30 frequency\n\n\nThe exact speed depends on the machine, but no need to overgrind or stress the mill.\n\n\nAdd 750\\({\\mu}L\\) of CTAB + beta-mercaptoethanol isolation buffer to each tube with the beads still in.\n\n\nPay attention to not cause any splash-contamination when working with many samples. Close the tubes as they are finished.\n\n\nMix by inversion. Give each tube a little flick or touch with the vortex genie to ensure tissue is not caked together at the bottom of the tube.\nLet it incubate in a waterbath at 65\\(^\\circ\\)C for 30 minutes.\n\n\nInvert or lightly vortex every 10 minutes to make sure tissue is suspended in buffer.\n\nWhile this is happening make 24:1 Chloroform:isoamyl alcohol here; (24/25) ✕ total volume needed (V) = chloroform volume (C). V-C = isoamyl alcohol volume needed.\n\n\nRemove from waterbath and add 750\\({\\mu}L\\) of chloroform: isoamyl alcohol (24:1)\nLet it incubate at room temperature on an orbital shaker for 30 minutes (250 rev/minute).\n\n\nPut the block with tubes sidesways to allow more shaking. Place other objects on the platform to ensure the tubes aren’t shaken off.\n\n\nCentrifuge the tubes at room temp at 12,500rpm for 15 minutes.\nTransfer 500uL of top aqueous layer to a new sterile 2mL Eppendrof Safelock.\n\n\n\nBe very careful not to touch the bottom layer or the precipitate between the two, which can contaminate/inhibit PCR.\n\n\nAdd 500\\({\\mu}L\\) of cold isopropanol to each tube.\n\n\nKeep your aliquoted isopropanol in the -20\\(^\\circ\\)C freezer until you need it.\n\n\nKeep samples in the -20\\(^\\circ\\)C freezer for at least 24 hours.\n\n\nLeaving the samples in the freezer longer at this step yields more DNA.\n\n\n\n\nPurification\n\nDay Two\n*See prep*\n\nCentrifuge at 8,000rpm for 10 minutes at 4\\(^\\circ\\)C\n\n\nA refrigerated centrifuge is used here.\n\n\nDecant the aqueous phase\n\n\nEnsure that you do not dislodged the pelleted DNA and discard it by accident\n\n\nAdd 700\\({\\mu}L\\) of cold 80% ethanol to wash the pellet\n\n\nPrepare the ethanol fresh and keep it in the -20\\(^\\circ\\)C freezer until you need it.\nEnsure pellet is dislodged in order to be washed fully\n\n\nCentrifuge at 8,000rpm for 10 minutes at 4\\(^\\circ\\)C\nDecant the aqueous phase and air dry on bench for 10 minutes\nResuspend the pellets in 100\\({\\mu}L\\) of TE buffer\nAdd 2\\({\\mu}L\\) of RNAse A1 to each sample\nIncubate in water bath at 37\\(^\\circ\\)C for 30 minutes\nAdd 50\\({\\mu}\\)L of 5M ammonium acetate\nAdd 200\\({\\mu}\\)L of cold absolute ethanol2\nMix by inversion\nIncubate at -20\\(^\\circ\\)C for 30 minutes\nCentrifuge at 11,000rpm for 10 minutes at 4\\(^\\circ\\)C\nDiscard the aqueous phase\nAdd 700\\({\\mu}L\\) of cold 80% ethanol to wash the pellet\nCentrifuge at 11,000rpm for 10 minutes at 4\\(^\\circ\\)C\nAllow the pellet to dry overnight at room temperature or until it is 100% dry\n\n\nA method for pellet drying is turning the tube upside-down at about a 45\\(^\\circ\\) angle. Just check that the pellet is not loose\n\n\n\n\nResuspension\n\nElute pellets in 55uL of molecular grade water\nPlace samples in an incubator to dissolve for a few hours at 37\\(^\\circ\\)C\nRun nanodrop/gel/Qubit directly after or store in fridge until it’s time to be analyzed\n\nNotes about resuspension: You can use other buffers for resuspension too. It depends on the downstream application and long-term storage plan.\n\n\n\n\nDoyle, Jeff J, and Jane L Doyle. 1987. “A Rapid DNA Isolation Procedure for Small Quantities of Fresh Leaf Tissue.” Phytochemical Bulletin.\n\n\nSchenk, John J, L Ellie Becklund, S James Carey, and Paige P Fabre. 2023. “What Is the ‘Modified’ CTAB Protocol? Characterizing Modifications to the CTAB DNA Extraction Protocol.” Applications in Plant Sciences 11 (3): e11517.",
+    "crumbs": [
+      "Lab",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>DNA Extraction</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02_Lab/dna_extraction.html#footnotes",
+    "href": "chapters/02_Lab/dna_extraction.html#footnotes",
+    "title": "3  DNA Extraction",
+    "section": "",
+    "text": "At a concentration of 5\\({\\mu}\\)g/mL. Adjust accordingly to a total 10\\({\\mu}\\)g/mL if yours is at a different concentration.↩︎\n95% EtOH is absolutely fine↩︎",
+    "crumbs": [
+      "Lab",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>DNA Extraction</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02_Lab/chromosome_squash.html",
+    "href": "chapters/02_Lab/chromosome_squash.html",
+    "title": "4  Chromosome Squash Protocol",
+    "section": "",
+    "text": "4.1 Catching chromosomes in mitosis\nLong before sequence based research, there was a lot of work done on the structure of chromosomes. To do this, scientists needed to be able to visualize chromosomes under the microscope. This is not an easy task, as chromosomes are only visible during mitosis, and they are very small. To catch chromosomes in mitosis, scientists use a technique called “chromosome squash”. This technique involves taking a sample of cells, treating them with a chemical that arrests them in mitosis, and then squashing them between two slides to spread out the chromosomes for visualization. The chemical commonly used to arrest cells in mitosis is called colchicine. Colchicine disrupts the formation of the mitotic spindle, which is necessary for chromosome segregation. By treating cells with colchicine, scientists can increase the number of cells in mitosis, making it easier to catch chromosomes in the act. Other techniques such as ice water or chemicals such as 8-hydroxyquinoline can also be used to arrest cells in mitosis. Once the cells are arrested, they can be fixed and stained to visualize the chromosomes under a microscope. This technique has been instrumental in advancing our understanding of chromosome structure and function, and it continues to be used in research today. The lab continues to use chromosome squashes when growing root tips are available for plants of interest to study ploidy and genome architecture.",
+    "crumbs": [
+      "Lab",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Chromosome Squash Protocol</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02_Lab/chromosome_squash.html#buffers",
+    "href": "chapters/02_Lab/chromosome_squash.html#buffers",
+    "title": "4  Chromosome Squash Protocol",
+    "section": "4.2 Buffers",
+    "text": "4.2 Buffers\n\nColchicene: 0.05% in water Section A.1\nCarnoy’s fixative: 3:1 ethanol:acetic acid\n70% ethanol\n1M HCl\n1% aceto-orcein in 45% acetic acid",
+    "crumbs": [
+      "Lab",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Chromosome Squash Protocol</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02_Lab/gel_electrophoresis.html",
+    "href": "chapters/02_Lab/gel_electrophoresis.html",
+    "title": "5  Gel Electrophoresis",
+    "section": "",
+    "text": "5.1 Location\nIt’s located on the far back bench to the right of the fridge, supplies are in the drawer underneath The gel imager is located in Imara Perera’s lab",
+    "crumbs": [
+      "Lab",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Gel Electrophoresis</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02_Lab/gel_electrophoresis.html#table-1.-reagent-amounts-for-different-applications.",
+    "href": "chapters/02_Lab/gel_electrophoresis.html#table-1.-reagent-amounts-for-different-applications.",
+    "title": "5  Gel Electrophoresis",
+    "section": "5.2 Table 1. Reagent amounts for different applications.",
+    "text": "5.2 Table 1. Reagent amounts for different applications.\n\n\n\n\n\n\n\n\n\n\n\n1X TAE (Gel Size)\nHMW DNA (0.80%)\nDNA/Total RNA (1%)\nPCR products (1.40%)\nDigests/ Genotyping (2%)\nSybr Safe\n\n\n\n\n30mL (small)\n0.24g\n0.3g\n0.42g\n0.6g\n3uL\n\n\n50mL (medium)\n0.4g\n0.5g\n0.7g\n1g\n5uL",
+    "crumbs": [
+      "Lab",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Gel Electrophoresis</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02_Lab/gel_electrophoresis.html#how-to-do-it",
+    "href": "chapters/02_Lab/gel_electrophoresis.html#how-to-do-it",
+    "title": "5  Gel Electrophoresis",
+    "section": "5.3 How To Do It",
+    "text": "5.3 How To Do It\n\nPrep the gel mold. Select your gel rig size (either 30mL or 50mL), seal off the gel mold with the rubber end caps or use the gel casting tray in the drawer, and insert the comb you want to use. There are a range of combs for creating a variable number of wells.\nMix reagents. Mix the appropriate amount of agarose into a glass flask with the appropriate volume of 1x TAE buffer, based on the values in Table 1. Do not add the SYBR Safe until after the microwave step!\nMicrowave. Place the flask in the microwave for 1 minute, then check if there are any crystals left. If so put it in for 10/20 more seconds\nCool. Use autoclave glove to carry the flask over to the sink and place it under cold running water while you swirl it until you can comfortably touch the bottom of the flask\nAdd Sybr Safe. Add the appropriate volume of SYBR Safe based on the values in Table 1 and swirl to mix. If the agarose is too cool, the SYBR Safe will not mix into solution and you will need to start over.\nCast gel. Pour the agarose solution into the prepared gel mold and cover with tinfoil. Let it solidify at room temperature for 15-30min; the comb will resist being pulled out when it is ready. Remove the gel from the casting tray/remove the rubber ends and put the gel (with the casting tray) into the gel rig.\nPrep samples. On a small piece of parafilm, pipette 1uL of 6X loading dye for each sample you will be running well-spaced along the parafilm. Mix 5uL of DNA with the 1uL of dye, pipetting up and down multiple times to mix (without going to second stop so no extra bubbles are added).\nLoad the gel. Add 5uL of DNA ladder (1kb or 100bp depending on the size of the samples) into the first lane. Then pipette 5uL of each dye:sample mix into each of the remaining wells. The sample should sink into the well, otherwise there was not enough dye added or there might be a non-aqueous solvent (ethanol) in the sample.\nRun the gel. Place the top on the rig and attach the positive and negative electrodes from the power supply, matching red to red and black to black. The top of the gel (the side with the wells) should be aligned with the black electrode, as the negatively charged DNA will run toward the positively charged (red) electrode. Turn the power supply on to 80-100V and run for ~30min, or until the dye front is about ¾ of the way down the gel.",
+    "crumbs": [
+      "Lab",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Gel Electrophoresis</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02_Lab/mixer_mill.html",
+    "href": "chapters/02_Lab/mixer_mill.html",
+    "title": "6  Mixer Mill",
+    "section": "",
+    "text": "6.1 Location\nIt’s located perpendicular to the window in the lab all the way to the left of that bench The supplies for it are in the drawer underneath and to the right",
+    "crumbs": [
+      "Lab",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Mixer Mill</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02_Lab/mixer_mill.html#how-to-use",
+    "href": "chapters/02_Lab/mixer_mill.html#how-to-use",
+    "title": "6  Mixer Mill",
+    "section": "6.2 How to use",
+    "text": "6.2 How to use\nThe most important thing is to make sure it’s balanced!\n1: take the two tube adapter racks (the white blocks) and place your samples inside making sure all tubes are closed and that they are placed in the exact same way as the other one\nIMAGE OF GOOD AND BAD\n2: fit the tube adapter racks into the metal arms, again making sure they are balanced\nIMAGE OF GOOD AND BAD\n3: tighten the clamps to where the pin on top sit comfortably in the groove (do NOT overtighten) 4: close the ‘lid’ and start the machine if there’s a horrible sound you’ve balanced it wrong and should shut it off immediately",
+    "crumbs": [
+      "Lab",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Mixer Mill</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02_Lab/nanodrop.html",
+    "href": "chapters/02_Lab/nanodrop.html",
+    "title": "7  Nanodrop Usage",
+    "section": "",
+    "text": "7.1 Location\nThe nanodrop is located in Imara Perera’s lab; 3rd floor room ___ to the left as you enter the door",
+    "crumbs": [
+      "Lab",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Nanodrop Usage</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02_Lab/nanodrop.html#supplies",
+    "href": "chapters/02_Lab/nanodrop.html#supplies",
+    "title": "7  Nanodrop Usage",
+    "section": "7.2 Supplies",
+    "text": "7.2 Supplies\nYou need to bring a 0-2uL pipette and pipette tips, your samples, and a ‘blank’ (what you used for eluteing the sample)",
+    "crumbs": [
+      "Lab",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Nanodrop Usage</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02_Lab/nanodrop.html#how-to",
+    "href": "chapters/02_Lab/nanodrop.html#how-to",
+    "title": "7  Nanodrop Usage",
+    "section": "7.3 How To",
+    "text": "7.3 How To\n1: Sign into the computer\n2: Click the nanodrop program located on the left side of the monitor screen\n3: Enter your password and hit enter\n4: Select what you’re running (we will mostly use nucleic)\n5: Allow the machine to run a wave length calibration\n6: Place 2uL of your blank on the tiny metal pedestal(sensor) making sure it is centered and there are no air bubbles\n7: Lower the arm and click “_____ blank”\n8: Once it says “load sample” lift the arm and wipe the sensor with a kim wipe before loading 2uL of sample 1 and lower the arm\n9: It will prompt you to name this workbook in order to save it, the suggested name is the date, you can keep that\n10: Click ___ in order to run the sample, once it’s done it will pop up a graph and a line of results on the table near the bottom of the screen\n11: Do this with all of your samples making sure to clean the sensor with a kim wipe after each sample\n12: Once you’re done take a picture of the table of results to write up in the DNA/RNA journals and spreadsheets\n13: You can then just click out of the program, sign out of the computer and leave. MAKE SURE THE ARM IS DOWN",
+    "crumbs": [
+      "Lab",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Nanodrop Usage</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02_Lab/autoclave.html",
+    "href": "chapters/02_Lab/autoclave.html",
+    "title": "8  Location",
+    "section": "",
+    "text": "8.1 Use of autoclave\nThe autoclave is located down the hall from us in Deyu’s lab, room ____. The key is hanging on the sample cabinet. When entering the lab, the door straight ahead holds the autoclave\nInstructions for how to use the autoclave are posted on the side of the machine\nSome things to know;",
+    "crumbs": [
+      "Lab",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Location</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02_Lab/autoclave.html#use-of-autoclave",
+    "href": "chapters/02_Lab/autoclave.html#use-of-autoclave",
+    "title": "8  Location",
+    "section": "",
+    "text": "Always use autoclave gloves\nAlways sign in\nMake sure that bottle lids are loosened, tubes are uncaped, pipette tip cases are open (this is so the steam doesn’t build up and explode/warp things)\nMake sure you read the correct piece of paper for what you are autoclaving\n\n\nBuffers/any liquids should be run under the Liquid cycle\n\n\nPipettes should be run under",
+    "crumbs": [
+      "Lab",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Location</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/buffers.html",
+    "href": "appendices/buffers.html",
+    "title": "Appendix A — Buffers",
+    "section": "",
+    "text": "A.1 0.05% colchicine\nFirst, prepare a 0.5% stock solution of colchicine by dissolving 0.25g of colchicine in 50mL of water. Then, dilute this stock solution to a working concentration of 0.05% by mixing 1 part of the stock solution with 9 parts of water. For example, to prepare 100mL of the working solution, mix 10mL of the stock solution with 90mL of water. The solutions should be stored in dark bottles at room temperature. Colchicine is a toxic substance, so it should be handled with care, using appropriate safety precautions such as gloves and eye protection.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Buffers</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/buffers.html#sec-tris",
+    "href": "appendices/buffers.html#sec-tris",
+    "title": "Appendix A — Buffers",
+    "section": "A.2 1.0M Tris-HCl, pH 8.0",
+    "text": "A.2 1.0M Tris-HCl, pH 8.0\nDissolve 121.14g of Tris base in approximately 800mL of water. Adjust the pH to 8.0 using concentrated hydrochloric acid (HCl). After adjusting the pH, add water to bring the final volume to 1 liter. Store the solution at room temperature or in a refrigerator for long-term use.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Buffers</span>"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "References",
+    "section": "",
+    "text": "Doyle, Jeff J, and Jane L Doyle. 1987. “A Rapid DNA Isolation\nProcedure for Small Quantities of Fresh Leaf Tissue.”\nPhytochemical Bulletin.\n\n\nSchenk, John J, L Ellie Becklund, S James Carey, and Paige P Fabre.\n2023. “What Is the ‘Modified’ CTAB Protocol?\nCharacterizing Modifications to the CTAB DNA Extraction\nProtocol.” Applications in Plant Sciences 11 (3):\ne11517.",
+    "crumbs": [
+      "Appendices",
+      "References"
+    ]
+  }
+]
