@@ -21,7 +21,7 @@ The protocol presented here is our laboratory's modified CTAB method, developed 
 ### Experiment Preparation
 Day 1:  
 
-1. Turn on water bath to 60$^\circ$C  
+1. Turn on water bath to 65$^\circ$C  
 
 2. Ensure you have cold isopropanol  
 
@@ -29,7 +29,7 @@ Day 2:
 
 1. Turn on refrigerated centrifuge  
 
-2. Turn on water bath to 37$^\circ$C  
+2. Turn on water bath to 35$^\circ$C  
 
 3. Ensure you have cold 100% and 80% ethanol (ETOH)
 
@@ -48,7 +48,7 @@ Day 2:
 
 **[Add B-ME after incubation.]**  
 Mix reagents in a 15mL falcon tube and add ddH20 to bring it up to 12.5mL.   
-Incubate at 60$^\circ$C for 30 minutes with stirring every 10 minutes.
+Incubate at 65$^\circ$C for 30 minutes with stirring every 10 minutes.
 
 ### Precipitation
 
@@ -84,14 +84,14 @@ Incubate at 60$^\circ$C for 30 minutes with stirring every 10 minutes.
 
 #### Day Two 
     *See prep*
-1. Centrifuge at 8,000rpm for 10 minutes at 4$^\circ$C
+1. Centrifuge at 11,000rpm for 10 minutes at 4$^\circ$C
  * A refrigerated centrifuge is used here. 
 2. Decant the aqueous phase
  * Ensure that you do not dislodged the pelleted DNA and discard it by accident
 3. Add 700${\mu}L$ of cold 80% ethanol to wash the pellet
  * Prepare the ethanol fresh and keep it in the -20$^\circ$C freezer until you need it.
  * Ensure pellet is dislodged in order to be washed fully
-4. Centrifuge at 8,000rpm for 10 minutes at 4$^\circ$C  
+4. Centrifuge at 11,000rpm for 10 minutes at 4$^\circ$C  
 
 5. Decant the aqueous phase and air dry on bench for 10 minutes  
 
@@ -122,9 +122,9 @@ Incubate at 60$^\circ$C for 30 minutes with stirring every 10 minutes.
 
 ### Resuspension
 
-1. Elute pellets in 55uL of molecular grade water
+1. Elute pellets in 57uL of molecular grade water
 2. Place samples in an incubator to dissolve for a few hours at 37$^\circ$C
-3. Run nanodrop/gel/Qubit directly after or store in fridge until it's  time to be analyzed 
+3. Run nanodrop/gel/Qubit directly after or store in freezer until it's  time to be analyzed 
 
 Notes about resuspension: You can use other buffers for resuspension too. It depends on the downstream application and long-term storage plan.
 

@@ -1,0 +1,20 @@
+# Qubit
+
+## Location
+The qubit machine and most supplies are located in the drawer under the bench closest to the lab office.
+The RNA working solution and the RNA and DNA standards are in the fridge.
+
+## What you'll need
+1. DNA working solution (drawer) or RNA working solution (fridge) 
+2. PCR tubes (drawer), one for each sample you have
+3. Your DNA/RNA
+
+## How to use the machine
+You will plug the machine in, there is no power button, it will automatically turn on. You will then select what samples you are reading (DNA or RNA). That will take you to another page where you will click what type of kit you used. We use 1x Broad Range.
+Click that option and you will be ready to read your samples. Make sure the volume on the qubit screen is 1uL and it's in ng/uL
+
+## How to prep and read the samples
+Make sure your samples are room temperature, let them sit out for around 20-30 minutes. (If you are doing RNA aliquote around 2mL working solution to bring up to room temperature make sure it's protected from light with aluminum foil etc.) Turn off/dim lights
+in your working area. Pipette 199uL working solution into each of your tubes and then add 1uL of your DNA, making extra sure the droplet remains in the tube and isn't pulled out stuck to your pipette tip.
+The next step is vortexing the working solution/sample mix for 2-3 seconds befoer putting them in a dark drawer to incubate at room temperature for two minutes. After this incubation you can begin reading your samples.
+Insert the tube into the well at the top of the machine, close the lid and click read sample. 

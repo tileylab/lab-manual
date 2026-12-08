@@ -25,6 +25,7 @@ book:
         - chapters/02_Lab/mixer_mill.qmd
         - chapters/02_Lab/nanodrop.qmd
         - chapters/02_Lab/autoclave.qmd
+        - chapters/02_Lab/qubit.qmd
     - part: chapters/03_Field/field_part.qmd
       chapters:
         - chapters/03_Field/silica_tissue.qmd
